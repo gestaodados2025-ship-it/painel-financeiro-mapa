@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "29/11/2026 05:02",
+  "atualizado_em": "29/11/2026 07:02",
   "ugs_monitoradas": [
     "130010",
     "130141",
@@ -69005,10 +69005,10 @@
       "processo": "-9",
       "contrato_planilha": NaN,
       "departamento": NaN,
-      "empenhado": 0.0,
+      "empenhado": 220.81,
       "a_liquidar": 0.0,
-      "liquidado_a_pagar": 0.0,
-      "pago_acumulado": 0.0
+      "liquidado_a_pagar": 216.41,
+      "pago_acumulado": 4.4
     },
     {
       "tipo_recurso": "RAP001 (RAP_214Z)",
@@ -69022,10 +69022,10 @@
       "processo": "-9",
       "contrato_planilha": NaN,
       "departamento": NaN,
-      "empenhado": 0.0,
+      "empenhado": 830.41,
       "a_liquidar": 0.0,
       "liquidado_a_pagar": 0.0,
-      "pago_acumulado": 0.0
+      "pago_acumulado": 830.41
     },
     {
       "tipo_recurso": "RAP001 (RAP_20ZV)",
@@ -69073,10 +69073,10 @@
       "processo": "-9",
       "contrato_planilha": NaN,
       "departamento": NaN,
-      "empenhado": 0.0,
+      "empenhado": 243.91,
       "a_liquidar": 0.0,
       "liquidado_a_pagar": 0.0,
-      "pago_acumulado": 0.0
+      "pago_acumulado": 243.91
     },
     {
       "tipo_recurso": "RAP001 (RAP_20ZV)",
@@ -71249,9 +71249,9 @@
       "processo": "-9",
       "contrato_planilha": NaN,
       "departamento": NaN,
-      "empenhado": 0.0,
-      "a_liquidar": 0.0,
-      "liquidado_a_pagar": 0.0,
+      "empenhado": 5522.34,
+      "a_liquidar": 2761.17,
+      "liquidado_a_pagar": 2761.17,
       "pago_acumulado": 0.0
     },
     {
@@ -71266,9 +71266,9 @@
       "processo": "-9",
       "contrato_planilha": NaN,
       "departamento": NaN,
-      "empenhado": 0.0,
-      "a_liquidar": 0.0,
-      "liquidado_a_pagar": 0.0,
+      "empenhado": 1123.3,
+      "a_liquidar": 561.65,
+      "liquidado_a_pagar": 561.65,
       "pago_acumulado": 0.0
     },
     {
@@ -71368,10 +71368,10 @@
       "processo": "-9",
       "contrato_planilha": NaN,
       "departamento": NaN,
-      "empenhado": 0.0,
-      "a_liquidar": 0.0,
-      "liquidado_a_pagar": 0.0,
-      "pago_acumulado": 0.0
+      "empenhado": 1498.56,
+      "a_liquidar": 736.87,
+      "liquidado_a_pagar": 736.87,
+      "pago_acumulado": 24.82
     },
     {
       "tipo_recurso": "RAP001 (RAP_8622)",
@@ -71487,9 +71487,9 @@
       "processo": "-9",
       "contrato_planilha": NaN,
       "departamento": NaN,
-      "empenhado": 0.0,
-      "a_liquidar": 0.0,
-      "liquidado_a_pagar": 0.0,
+      "empenhado": 100.0,
+      "a_liquidar": 50.0,
+      "liquidado_a_pagar": 50.0,
       "pago_acumulado": 0.0
     },
     {
@@ -71504,9 +71504,9 @@
       "processo": "-9",
       "contrato_planilha": NaN,
       "departamento": NaN,
-      "empenhado": 0.0,
-      "a_liquidar": 0.0,
-      "liquidado_a_pagar": 0.0,
+      "empenhado": 100.0,
+      "a_liquidar": 50.0,
+      "liquidado_a_pagar": 50.0,
       "pago_acumulado": 0.0
     },
     {
@@ -71521,9 +71521,9 @@
       "processo": "-9",
       "contrato_planilha": NaN,
       "departamento": NaN,
-      "empenhado": 0.0,
-      "a_liquidar": 0.0,
-      "liquidado_a_pagar": 0.0,
+      "empenhado": 100.0,
+      "a_liquidar": 50.0,
+      "liquidado_a_pagar": 50.0,
       "pago_acumulado": 0.0
     },
     {
@@ -71538,9 +71538,9 @@
       "processo": "-9",
       "contrato_planilha": NaN,
       "departamento": NaN,
-      "empenhado": 0.0,
-      "a_liquidar": 0.0,
-      "liquidado_a_pagar": 0.0,
+      "empenhado": 100.0,
+      "a_liquidar": 50.0,
+      "liquidado_a_pagar": 50.0,
       "pago_acumulado": 0.0
     },
     {
@@ -71691,10 +71691,10 @@
       "processo": "-9",
       "contrato_planilha": NaN,
       "departamento": NaN,
-      "empenhado": 0.0,
-      "a_liquidar": 0.0,
-      "liquidado_a_pagar": 0.0,
-      "pago_acumulado": 0.0
+      "empenhado": 48056.39,
+      "a_liquidar": 7895.28,
+      "liquidado_a_pagar": 7895.28,
+      "pago_acumulado": 32265.83
     },
     {
       "tipo_recurso": "RAP001 (RAP_214Z)",
@@ -71708,10 +71708,10 @@
       "processo": "-9",
       "contrato_planilha": NaN,
       "departamento": NaN,
-      "empenhado": 0.0,
+      "empenhado": 9296.06,
       "a_liquidar": 0.0,
       "liquidado_a_pagar": 0.0,
-      "pago_acumulado": 0.0
+      "pago_acumulado": 9296.06
     },
     {
       "tipo_recurso": "RAP001 (RAP_20ZV)",
@@ -72456,9 +72456,9 @@
       "processo": "-9",
       "contrato_planilha": NaN,
       "departamento": NaN,
-      "empenhado": 0.0,
-      "a_liquidar": 0.0,
-      "liquidado_a_pagar": 0.0,
+      "empenhado": 14492.1,
+      "a_liquidar": 7246.05,
+      "liquidado_a_pagar": 7246.05,
       "pago_acumulado": 0.0
     },
     {
@@ -72813,9 +72813,9 @@
       "processo": "-9",
       "contrato_planilha": NaN,
       "departamento": NaN,
-      "empenhado": 0.0,
-      "a_liquidar": 0.0,
-      "liquidado_a_pagar": 0.0,
+      "empenhado": 2870.38,
+      "a_liquidar": 1435.19,
+      "liquidado_a_pagar": 1435.19,
       "pago_acumulado": 0.0
     },
     {
@@ -72830,9 +72830,9 @@
       "processo": "-9",
       "contrato_planilha": NaN,
       "departamento": NaN,
-      "empenhado": 0.0,
-      "a_liquidar": 0.0,
-      "liquidado_a_pagar": 0.0,
+      "empenhado": 9910.1,
+      "a_liquidar": 4955.05,
+      "liquidado_a_pagar": 4955.05,
       "pago_acumulado": 0.0
     },
     {
@@ -72847,9 +72847,9 @@
       "processo": "-9",
       "contrato_planilha": NaN,
       "departamento": NaN,
-      "empenhado": 0.0,
-      "a_liquidar": 0.0,
-      "liquidado_a_pagar": 0.0,
+      "empenhado": 17560.9,
+      "a_liquidar": 8780.45,
+      "liquidado_a_pagar": 8780.45,
       "pago_acumulado": 0.0
     },
     {
@@ -75550,10 +75550,10 @@
       "processo": "-9",
       "contrato_planilha": NaN,
       "departamento": NaN,
-      "empenhado": 0.0,
+      "empenhado": 1700.0,
       "a_liquidar": 0.0,
       "liquidado_a_pagar": 0.0,
-      "pago_acumulado": 0.0
+      "pago_acumulado": 1700.0
     },
     {
       "tipo_recurso": "RAP001 (RAP_215A)",
@@ -75805,10 +75805,10 @@
       "processo": "-9",
       "contrato_planilha": NaN,
       "departamento": NaN,
-      "empenhado": 0.0,
+      "empenhado": 839.67,
       "a_liquidar": 0.0,
       "liquidado_a_pagar": 0.0,
-      "pago_acumulado": 0.0
+      "pago_acumulado": 839.67
     },
     {
       "tipo_recurso": "RAP001 (RAP_20ZV)",
@@ -76519,9 +76519,9 @@
       "processo": "-9",
       "contrato_planilha": NaN,
       "departamento": NaN,
-      "empenhado": 0.0,
-      "a_liquidar": 0.0,
-      "liquidado_a_pagar": 0.0,
+      "empenhado": 115.52,
+      "a_liquidar": 57.76,
+      "liquidado_a_pagar": 57.76,
       "pago_acumulado": 0.0
     },
     {
@@ -76655,10 +76655,10 @@
       "processo": "-9",
       "contrato_planilha": NaN,
       "departamento": NaN,
-      "empenhado": 0.0,
-      "a_liquidar": 0.0,
-      "liquidado_a_pagar": 0.0,
-      "pago_acumulado": 0.0
+      "empenhado": 571.75,
+      "a_liquidar": 266.27,
+      "liquidado_a_pagar": 266.27,
+      "pago_acumulado": 39.21
     },
     {
       "tipo_recurso": "RAP001 (RAP_20ZV)",
@@ -76740,10 +76740,10 @@
       "processo": "-9",
       "contrato_planilha": NaN,
       "departamento": NaN,
-      "empenhado": 0.0,
+      "empenhado": 143.09,
       "a_liquidar": 0.0,
       "liquidado_a_pagar": 0.0,
-      "pago_acumulado": 0.0
+      "pago_acumulado": 143.09
     },
     {
       "tipo_recurso": "RAP001 (RAP_20ZV)",
@@ -76842,9 +76842,9 @@
       "processo": "-9",
       "contrato_planilha": NaN,
       "departamento": NaN,
-      "empenhado": 0.0,
-      "a_liquidar": 0.0,
-      "liquidado_a_pagar": 0.0,
+      "empenhado": 400.0,
+      "a_liquidar": 200.0,
+      "liquidado_a_pagar": 200.0,
       "pago_acumulado": 0.0
     },
     {
@@ -76893,10 +76893,10 @@
       "processo": "-9",
       "contrato_planilha": NaN,
       "departamento": NaN,
-      "empenhado": 0.0,
+      "empenhado": 351.42,
       "a_liquidar": 0.0,
       "liquidado_a_pagar": 0.0,
-      "pago_acumulado": 0.0
+      "pago_acumulado": 351.42
     },
     {
       "tipo_recurso": "RAP001 (RAP_20ZV)",
@@ -77301,10 +77301,10 @@
       "processo": "-9",
       "contrato_planilha": NaN,
       "departamento": NaN,
-      "empenhado": 0.0,
+      "empenhado": 428.3,
       "a_liquidar": 0.0,
       "liquidado_a_pagar": 0.0,
-      "pago_acumulado": 0.0
+      "pago_acumulado": 428.3
     },
     {
       "tipo_recurso": "RAP001 (RAP_215A)",
@@ -156402,10 +156402,10 @@
       "processo": "-9",
       "contrato_planilha": NaN,
       "departamento": NaN,
-      "empenhado": 0.0,
+      "empenhado": 180000.0,
       "a_liquidar": 0.0,
       "liquidado_a_pagar": 0.0,
-      "pago_acumulado": 0.0
+      "pago_acumulado": 180000.0
     },
     {
       "tipo_recurso": "RAP001 (RAP_20ZV)",
@@ -182803,10 +182803,10 @@
       "processo": "-9",
       "contrato_planilha": NaN,
       "departamento": NaN,
-      "empenhado": 0.0,
+      "empenhado": 880472.0,
       "a_liquidar": 0.0,
       "liquidado_a_pagar": 0.0,
-      "pago_acumulado": 0.0
+      "pago_acumulado": 880472.0
     },
     {
       "tipo_recurso": "RAP001 (RAP_21B6)",
