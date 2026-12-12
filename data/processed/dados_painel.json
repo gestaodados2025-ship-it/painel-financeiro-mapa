@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "11/12/2026 17:53",
+  "atualizado_em": "12/12/2026 09:20",
   "ugs_monitoradas": [
     "130010",
     "130141",
@@ -10,15 +10,15 @@
   "evolucao_mensal": {
     "OUT/2026": {
       "EXE_PAGO_MES": 0.0,
-      "RAP_PAGO_MES": 154476237.8999999
+      "RAP_PAGO_MES": 154110571.66999993
     },
     "NOV/2026": {
       "EXE_PAGO_MES": 0.0,
-      "RAP_PAGO_MES": 67466481.36
+      "RAP_PAGO_MES": 67468311.8
     },
     "DEZ/2026": {
       "EXE_PAGO_MES": 0.0,
-      "RAP_PAGO_MES": 17631489.759999994
+      "RAP_PAGO_MES": 51886074.1
     },
     "JAN/2026": {
       "EXE_PAGO_MES": 0.0,
@@ -26,35 +26,35 @@
     },
     "FEV/2026": {
       "EXE_PAGO_MES": 0.0,
-      "RAP_PAGO_MES": 134149046.62000003
+      "RAP_PAGO_MES": 134145446.88000003
     },
     "MAR/2026": {
       "EXE_PAGO_MES": 0.0,
-      "RAP_PAGO_MES": 401917001.9599999
+      "RAP_PAGO_MES": 401916991.9599999
     },
     "ABR/2026": {
       "EXE_PAGO_MES": 0.0,
-      "RAP_PAGO_MES": 139281565.52
+      "RAP_PAGO_MES": 138391911.68
     },
     "MAI/2026": {
       "EXE_PAGO_MES": 0.0,
-      "RAP_PAGO_MES": 850108271.77
+      "RAP_PAGO_MES": 852099894.84
     },
     "JUN/2026": {
       "EXE_PAGO_MES": 0.0,
-      "RAP_PAGO_MES": 949049335.7000002
+      "RAP_PAGO_MES": 950467794.0400002
     },
     "JUL/2026": {
       "EXE_PAGO_MES": 0.0,
-      "RAP_PAGO_MES": 1050165031.6800005
+      "RAP_PAGO_MES": 1047278596.5100005
     },
     "AGO/2026": {
       "EXE_PAGO_MES": 0.0,
-      "RAP_PAGO_MES": 28570791.379999995
+      "RAP_PAGO_MES": 25813707.289999995
     },
     "SET/2026": {
       "EXE_PAGO_MES": 0.0,
-      "RAP_PAGO_MES": 1080270348.6900005
+      "RAP_PAGO_MES": 1080247049.0300007
     }
   },
   "empenhos_tesouro": [
@@ -65,7 +65,7 @@
       "mes_referencia": "DEZ/2026",
       "ug_executora": "130255",
       "acao": "1211",
-      "ptres": "267935",
+      "ptres": "267933",
       "favorecido": "-9",
       "processo": "-9",
       "contrato_planilha": "",
@@ -13174,7 +13174,7 @@
       "acao": "2161",
       "ptres": "249598",
       "favorecido": "13007114268",
-      "processo": "21160.002404/2026-12",
+      "processo": "-9",
       "contrato_planilha": "",
       "departamento": "",
       "empenhado": 0.0,
@@ -13191,7 +13191,7 @@
       "acao": "2161",
       "ptres": "249598",
       "favorecido": "13007114268",
-      "processo": "21160.002483/2026-61",
+      "processo": "-9",
       "contrato_planilha": "",
       "departamento": "",
       "empenhado": 0.0,
@@ -21786,6 +21786,23 @@
     },
     {
       "tipo_recurso": "EXE001 (Exercicio 2026)",
+      "ne_ccor": "130027000012026NE000151",
+      "ne_curta": "2026NE000151",
+      "mes_referencia": "DEZ/2026",
+      "ug_executora": "130027",
+      "acao": "2000",
+      "ptres": "168953",
+      "favorecido": "37979739000105",
+      "processo": "21006.000476/202366",
+      "contrato_planilha": "",
+      "departamento": "",
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
+      "pago_acumulado": 0.0
+    },
+    {
+      "tipo_recurso": "EXE001 (Exercicio 2026)",
       "ne_ccor": "130028000012026NE000001",
       "ne_curta": "2026NE000001",
       "mes_referencia": "DEZ/2026",
@@ -23792,6 +23809,23 @@
     },
     {
       "tipo_recurso": "EXE001 (Exercicio 2026)",
+      "ne_ccor": "130029000012026NE000173",
+      "ne_curta": "2026NE000173",
+      "mes_referencia": "DEZ/2026",
+      "ug_executora": "130029",
+      "acao": "8606",
+      "ptres": "249597",
+      "favorecido": "34028316000537",
+      "processo": "21012.000031/2026-49",
+      "contrato_planilha": "",
+      "departamento": "",
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
+      "pago_acumulado": 0.0
+    },
+    {
+      "tipo_recurso": "EXE001 (Exercicio 2026)",
       "ne_ccor": "130056000012026NE000006",
       "ne_curta": "2026NE000006",
       "mes_referencia": "DEZ/2026",
@@ -24939,6 +24973,23 @@
       "ptres": "168953",
       "favorecido": "17281106000103",
       "processo": "-9",
+      "contrato_planilha": "",
+      "departamento": "",
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
+      "pago_acumulado": 0.0
+    },
+    {
+      "tipo_recurso": "EXE001 (Exercicio 2026)",
+      "ne_ccor": "130056000012026NE000295",
+      "ne_curta": "2026NE000295",
+      "mes_referencia": "DEZ/2026",
+      "ug_executora": "130056",
+      "acao": "8606",
+      "ptres": "249597",
+      "favorecido": "49123545000184",
+      "processo": "21028.002546/2026-12",
       "contrato_planilha": "",
       "departamento": "",
       "empenhado": 0.0,
@@ -30218,6 +30269,23 @@
     },
     {
       "tipo_recurso": "EXE001 (Exercicio 2026)",
+      "ne_ccor": "130067000012026NE000291",
+      "ne_curta": "2026NE000291",
+      "mes_referencia": "DEZ/2026",
+      "ug_executora": "130067",
+      "acao": "2000",
+      "ptres": "168953",
+      "favorecido": "61017986000105",
+      "processo": "008/2026",
+      "contrato_planilha": "",
+      "departamento": "",
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
+      "pago_acumulado": 0.0
+    },
+    {
+      "tipo_recurso": "EXE001 (Exercicio 2026)",
       "ne_ccor": "130069000012026NE000002",
       "ne_curta": "2026NE000002",
       "mes_referencia": "DEZ/2026",
@@ -31262,7 +31330,7 @@
       "acao": "20ZV",
       "ptres": "261060",
       "favorecido": "40188257000133",
-      "processo": "21022001817202311",
+      "processo": "-9",
       "contrato_planilha": "",
       "departamento": "",
       "empenhado": 0.0,
@@ -31433,6 +31501,74 @@
       "ptres": "229363",
       "favorecido": "14941072000148",
       "processo": "21022022936202227",
+      "contrato_planilha": "",
+      "departamento": "",
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
+      "pago_acumulado": 0.0
+    },
+    {
+      "tipo_recurso": "EXE001 (Exercicio 2026)",
+      "ne_ccor": "130069000012026NE000164",
+      "ne_curta": "2026NE000164",
+      "mes_referencia": "DEZ/2026",
+      "ug_executora": "130069",
+      "acao": "2000",
+      "ptres": "168953",
+      "favorecido": "24487206000156",
+      "processo": "21022000419202621",
+      "contrato_planilha": "",
+      "departamento": "",
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
+      "pago_acumulado": 0.0
+    },
+    {
+      "tipo_recurso": "EXE001 (Exercicio 2026)",
+      "ne_ccor": "130069000012026NE000165",
+      "ne_curta": "2026NE000165",
+      "mes_referencia": "DEZ/2026",
+      "ug_executora": "130069",
+      "acao": "20ZV",
+      "ptres": "247476",
+      "favorecido": "24487206000156",
+      "processo": "21022000419202621",
+      "contrato_planilha": "",
+      "departamento": "",
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
+      "pago_acumulado": 0.0
+    },
+    {
+      "tipo_recurso": "EXE001 (Exercicio 2026)",
+      "ne_ccor": "130069000012026NE000166",
+      "ne_curta": "2026NE000166",
+      "mes_referencia": "DEZ/2026",
+      "ug_executora": "130069",
+      "acao": "20ZV",
+      "ptres": "261060",
+      "favorecido": "05340639000130",
+      "processo": "21022000269202655",
+      "contrato_planilha": "",
+      "departamento": "",
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
+      "pago_acumulado": 0.0
+    },
+    {
+      "tipo_recurso": "EXE001 (Exercicio 2026)",
+      "ne_ccor": "130069000012026NE000167",
+      "ne_curta": "2026NE000167",
+      "mes_referencia": "DEZ/2026",
+      "ug_executora": "130069",
+      "acao": "20ZV",
+      "ptres": "261060",
+      "favorecido": "04613668000165",
+      "processo": "-9",
       "contrato_planilha": "",
       "departamento": "",
       "empenhado": 0.0,
@@ -63436,6 +63572,57 @@
     },
     {
       "tipo_recurso": "EXE001 (Exercicio 2026)",
+      "ne_ccor": "130141000012026NE001044",
+      "ne_curta": "2026NE001044",
+      "mes_referencia": "DEZ/2026",
+      "ug_executora": "130141",
+      "acao": "20ZV",
+      "ptres": "261158",
+      "favorecido": "01373620000139",
+      "processo": "21000048501202694",
+      "contrato_planilha": "",
+      "departamento": "",
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
+      "pago_acumulado": 0.0
+    },
+    {
+      "tipo_recurso": "EXE001 (Exercicio 2026)",
+      "ne_ccor": "130141000012026NE001045",
+      "ne_curta": "2026NE001045",
+      "mes_referencia": "DEZ/2026",
+      "ug_executora": "130141",
+      "acao": "20ZV",
+      "ptres": "261159",
+      "favorecido": "18338194000103",
+      "processo": "21000027696202639",
+      "contrato_planilha": "",
+      "departamento": "",
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
+      "pago_acumulado": 0.0
+    },
+    {
+      "tipo_recurso": "EXE001 (Exercicio 2026)",
+      "ne_ccor": "130141000012026NE001046",
+      "ne_curta": "2026NE001046",
+      "mes_referencia": "DEZ/2026",
+      "ug_executora": "130141",
+      "acao": "20ZV",
+      "ptres": "261159",
+      "favorecido": "01612832000121",
+      "processo": "21000059561202632",
+      "contrato_planilha": "",
+      "departamento": "",
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
+      "pago_acumulado": 0.0
+    },
+    {
+      "tipo_recurso": "EXE001 (Exercicio 2026)",
       "ne_ccor": "130248000012026NE000007",
       "ne_curta": "2026NE000007",
       "mes_referencia": "DEZ/2026",
@@ -67234,7 +67421,7 @@
       "acao": "20ZV",
       "ptres": "261001",
       "favorecido": "13806854000101",
-      "processo": "21000.042899/2026-55",
+      "processo": "-9",
       "contrato_planilha": "",
       "departamento": "",
       "empenhado": 0.0,
@@ -67302,7 +67489,7 @@
       "acao": "20ZV",
       "ptres": "261158",
       "favorecido": "13806854000101",
-      "processo": "21000.042899/2026-55",
+      "processo": "-9",
       "contrato_planilha": "",
       "departamento": "",
       "empenhado": 0.0,
@@ -68747,7 +68934,7 @@
       "acao": "20ZV",
       "ptres": "261159",
       "favorecido": "13806854000101",
-      "processo": "21000.042899/2026-55",
+      "processo": "-9",
       "contrato_planilha": "",
       "departamento": "",
       "empenhado": 0.0,
@@ -69070,7 +69257,7 @@
       "acao": "20ZV",
       "ptres": "261155",
       "favorecido": "13806854000101",
-      "processo": "21000.042899/2026-55",
+      "processo": "-9",
       "contrato_planilha": "",
       "departamento": "",
       "empenhado": 0.0,
@@ -69206,7 +69393,7 @@
       "acao": "20ZV",
       "ptres": "261093",
       "favorecido": "61591459000100",
-      "processo": "21000.037626/2025-16",
+      "processo": "-9",
       "contrato_planilha": "",
       "departamento": "",
       "empenhado": 0.0,
@@ -69223,7 +69410,7 @@
       "acao": "20ZV",
       "ptres": "261091",
       "favorecido": "61591459000100",
-      "processo": "21000.037626/2025-16",
+      "processo": "-9",
       "contrato_planilha": "",
       "departamento": "",
       "empenhado": 0.0,
@@ -70108,6 +70295,23 @@
       "ptres": "261159",
       "favorecido": "31837899000125",
       "processo": "21167.000336/2025",
+      "contrato_planilha": "",
+      "departamento": "",
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
+      "pago_acumulado": 0.0
+    },
+    {
+      "tipo_recurso": "EXE001 (Exercicio 2026)",
+      "ne_ccor": "135039132032026NE000571",
+      "ne_curta": "2026NE000571",
+      "mes_referencia": "DEZ/2026",
+      "ug_executora": "135039",
+      "acao": "20ZV",
+      "ptres": "261159",
+      "favorecido": "50770682000190",
+      "processo": "21167.002499/2026",
       "contrato_planilha": "",
       "departamento": "",
       "empenhado": 0.0,
@@ -74802,10 +75006,10 @@
       "processo": "-9",
       "contrato_planilha": "PASSAGEM",
       "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO 000I)",
-      "empenhado": 4473.75,
+      "empenhado": 100.0,
       "a_liquidar": 0.0,
-      "liquidado_a_pagar": 4224.71,
-      "pago_acumulado": 249.04
+      "liquidado_a_pagar": 100.0,
+      "pago_acumulado": 0.0
     },
     {
       "tipo_recurso": "RAP001 (RAP_215A)",
@@ -74819,9 +75023,9 @@
       "processo": "-9",
       "contrato_planilha": "PASSAGEM",
       "departamento": "VERIFICAR (420013/GABINETE/DEFLO/DECAP · PO 0006)",
-      "empenhado": 49196.86,
+      "empenhado": 100.0,
       "a_liquidar": 0.0,
-      "liquidado_a_pagar": 49196.86,
+      "liquidado_a_pagar": 100.0,
       "pago_acumulado": 0.0
     },
     {
@@ -75737,10 +75941,10 @@
       "processo": "-9",
       "contrato_planilha": "PASSAGEM",
       "departamento": "VERIFICAR (420013/DECAP · PO 0001)",
-      "empenhado": 243.41,
+      "empenhado": 0.1,
       "a_liquidar": 0.0,
-      "liquidado_a_pagar": 0.0,
-      "pago_acumulado": 243.41
+      "liquidado_a_pagar": 0.1,
+      "pago_acumulado": 0.0
     },
     {
       "tipo_recurso": "RAP001 (RAP_20ZV)",
@@ -75754,10 +75958,10 @@
       "processo": "-9",
       "contrato_planilha": "PASSAGEM",
       "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO 0000)",
-      "empenhado": 291.68,
+      "empenhado": 1305.92,
       "a_liquidar": 0.0,
-      "liquidado_a_pagar": 109.56,
-      "pago_acumulado": 182.12
+      "liquidado_a_pagar": 814.12,
+      "pago_acumulado": 491.8
     },
     {
       "tipo_recurso": "RAP001 (RAP_20ZV)",
@@ -76725,8 +76929,8 @@
       "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO 0000)",
       "empenhado": 57370.91,
       "a_liquidar": 0.0,
-      "liquidado_a_pagar": 36585.65,
-      "pago_acumulado": 20785.26
+      "liquidado_a_pagar": 34416.45,
+      "pago_acumulado": 22954.46
     },
     {
       "tipo_recurso": "RAP001 (RAP_20ZV)",
@@ -76978,9 +77182,9 @@
       "processo": "-9",
       "contrato_planilha": "PASSAGEM",
       "departamento": "VERIFICAR (420013/DEPROS · PO 0001)",
-      "empenhado": 663.38,
-      "a_liquidar": 331.69,
-      "liquidado_a_pagar": 331.69,
+      "empenhado": 2.0,
+      "a_liquidar": 1.0,
+      "liquidado_a_pagar": 1.0,
       "pago_acumulado": 0.0
     },
     {
@@ -77012,9 +77216,9 @@
       "processo": "-9",
       "contrato_planilha": NaN,
       "departamento": NaN,
-      "empenhado": 5522.34,
-      "a_liquidar": 2761.17,
-      "liquidado_a_pagar": 2761.17,
+      "empenhado": 3099.76,
+      "a_liquidar": 1549.88,
+      "liquidado_a_pagar": 1549.88,
       "pago_acumulado": 0.0
     },
     {
@@ -77080,9 +77284,9 @@
       "processo": "-9",
       "contrato_planilha": "PASSAGEM",
       "departamento": "VERIFICAR (420013/GABINETE/DEFLO/DECAP · PO 0008)",
-      "empenhado": 100.12,
-      "a_liquidar": 50.06,
-      "liquidado_a_pagar": 50.06,
+      "empenhado": 2.0,
+      "a_liquidar": 1.0,
+      "liquidado_a_pagar": 1.0,
       "pago_acumulado": 0.0
     },
     {
@@ -77114,9 +77318,9 @@
       "processo": "-9",
       "contrato_planilha": "PASSAGEM",
       "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO 000I)",
-      "empenhado": 35249.9,
-      "a_liquidar": 17624.95,
-      "liquidado_a_pagar": 17624.95,
+      "empenhado": 2.0,
+      "a_liquidar": 1.0,
+      "liquidado_a_pagar": 1.0,
       "pago_acumulado": 0.0
     },
     {
@@ -77182,9 +77386,9 @@
       "processo": "-9",
       "contrato_planilha": "PASSAGEM",
       "departamento": "VERIFICAR (420013/DECAP · PO 0001)",
-      "empenhado": 2135.74,
-      "a_liquidar": 1067.87,
-      "liquidado_a_pagar": 1067.87,
+      "empenhado": 100.0,
+      "a_liquidar": 50.0,
+      "liquidado_a_pagar": 50.0,
       "pago_acumulado": 0.0
     },
     {
@@ -77284,9 +77488,9 @@
       "processo": "-9",
       "contrato_planilha": NaN,
       "departamento": NaN,
-      "empenhado": 7473.0,
-      "a_liquidar": 3736.5,
-      "liquidado_a_pagar": 3736.5,
+      "empenhado": 100.0,
+      "a_liquidar": 50.0,
+      "liquidado_a_pagar": 50.0,
       "pago_acumulado": 0.0
     },
     {
@@ -77318,9 +77522,9 @@
       "processo": "-9",
       "contrato_planilha": "PASSAGEM",
       "departamento": "VERIFICAR (420013/GABINETE/DEFLO/DECAP · PO 0004)",
-      "empenhado": 53.92,
-      "a_liquidar": 26.96,
-      "liquidado_a_pagar": 26.96,
+      "empenhado": 2.0,
+      "a_liquidar": 1.0,
+      "liquidado_a_pagar": 1.0,
       "pago_acumulado": 0.0
     },
     {
@@ -77335,10 +77539,10 @@
       "processo": "-9",
       "contrato_planilha": "PASSAGEM",
       "departamento": "CEPLAC",
-      "empenhado": 6176.58,
-      "a_liquidar": 106.55,
-      "liquidado_a_pagar": 106.55,
-      "pago_acumulado": 5963.48
+      "empenhado": 212.32,
+      "a_liquidar": 106.16,
+      "liquidado_a_pagar": 106.16,
+      "pago_acumulado": 0.0
     },
     {
       "tipo_recurso": "RAP001 (RAP_20ZY)",
@@ -77539,10 +77743,10 @@
       "processo": "-9",
       "contrato_planilha": "PASSAGEM",
       "departamento": "VERIFICAR (420013/GABINETE/DEFLO/DECAP · PO 0006)",
-      "empenhado": 2434.16,
-      "a_liquidar": 1171.46,
-      "liquidado_a_pagar": 1171.46,
-      "pago_acumulado": 91.24
+      "empenhado": 2.0,
+      "a_liquidar": 1.0,
+      "liquidado_a_pagar": 1.0,
+      "pago_acumulado": 0.0
     },
     {
       "tipo_recurso": "RAP001 (RAP_20ZV)",
@@ -78474,9 +78678,9 @@
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO 0000)",
-      "empenhado": 53663.86,
-      "a_liquidar": 26831.93,
-      "liquidado_a_pagar": 26831.93,
+      "empenhado": 92777.44,
+      "a_liquidar": 46388.72,
+      "liquidado_a_pagar": 46388.72,
       "pago_acumulado": 0.0
     },
     {
@@ -81874,10 +82078,10 @@
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO 0000)",
-      "empenhado": 4198.33,
+      "empenhado": 4198.34,
       "a_liquidar": 0.0,
       "liquidado_a_pagar": 0.0,
-      "pago_acumulado": 4198.33
+      "pago_acumulado": 4198.34
     },
     {
       "tipo_recurso": "RAP001 (RAP_20ZV)",
@@ -82027,8 +82231,8 @@
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO 0000)",
-      "empenhado": 167264.26,
-      "a_liquidar": 0.0,
+      "empenhado": 314782.08,
+      "a_liquidar": 147517.82,
       "liquidado_a_pagar": 147517.82,
       "pago_acumulado": 19746.44
     },
@@ -82197,9 +82401,9 @@
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO 0000)",
-      "empenhado": 1019.74,
+      "empenhado": 2617.26,
       "a_liquidar": 0.0,
-      "liquidado_a_pagar": 1019.74,
+      "liquidado_a_pagar": 2617.26,
       "pago_acumulado": 0.0
     },
     {
@@ -82806,12 +83010,12 @@
       "acao": "20ZV",
       "ptres": "00000004181",
       "favorecido": "76484013000145",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO 0000)",
-      "empenhado": 3600.0,
-      "a_liquidar": 1800.0,
-      "liquidado_a_pagar": 1800.0,
+      "processo": "21034.009070/2024-91",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -82823,12 +83027,12 @@
       "acao": "8593",
       "ptres": "APOIOPLAABC",
       "favorecido": "76535764000143",
-      "processo": "-9",
-      "contrato_planilha": "INDENIZAÇÃO",
-      "departamento": "VERIFICAR (420013/DEPROS · PO 0001)",
-      "empenhado": 1200.0,
-      "a_liquidar": 600.0,
-      "liquidado_a_pagar": 600.0,
+      "processo": "21034.043481/2025-97",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -82843,10 +83047,10 @@
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (420013/DEPROS · PO 0001)",
-      "empenhado": 56.9,
+      "empenhado": 1887.33,
       "a_liquidar": 0.0,
       "liquidado_a_pagar": 0.0,
-      "pago_acumulado": 56.9
+      "pago_acumulado": 1887.33
     },
     {
       "tipo_recurso": "RAP001 (RAP_20ZV)",
@@ -82894,10 +83098,10 @@
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO 0000)",
-      "empenhado": 2731.73,
+      "empenhado": 12223.24,
       "a_liquidar": 0.0,
       "liquidado_a_pagar": 0.0,
-      "pago_acumulado": 2731.73
+      "pago_acumulado": 12223.24
     },
     {
       "tipo_recurso": "RAP001 (RAP_20ZV)",
@@ -93856,12 +94060,12 @@
       "acao": "20ZV",
       "ptres": "I38580003",
       "favorecido": "27165620000137",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 141266.34,
-      "a_liquidar": 70633.17,
-      "liquidado_a_pagar": 70633.17,
+      "processo": "21000056110202139",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -103716,12 +103920,12 @@
       "acao": "20ZV",
       "ptres": "81000562R",
       "favorecido": "18338228000151",
-      "processo": "-9",
+      "processo": "21000066961202351",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO A400)",
-      "empenhado": 57342.74,
-      "a_liquidar": 28671.37,
-      "liquidado_a_pagar": 28671.37,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -103750,12 +103954,12 @@
       "acao": "20ZV",
       "ptres": "81000562R",
       "favorecido": "52382702000180",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO A400)",
-      "empenhado": 33279.22,
-      "a_liquidar": 16639.61,
-      "liquidado_a_pagar": 16639.61,
+      "processo": "21000066963202341",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -104328,12 +104532,12 @@
       "acao": "20ZV",
       "ptres": "81000562R",
       "favorecido": "81478133000170",
-      "processo": "-9",
+      "processo": "21000067529202388",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO A400)",
-      "empenhado": 93079.88,
-      "a_liquidar": 46539.94,
-      "liquidado_a_pagar": 46539.94,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -104345,12 +104549,12 @@
       "acao": "20ZV",
       "ptres": "81000562R",
       "favorecido": "77003424000134",
-      "processo": "-9",
+      "processo": "21000067530202311",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO A400)",
-      "empenhado": 72075.48,
-      "a_liquidar": 36037.74,
-      "liquidado_a_pagar": 36037.74,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -104464,12 +104668,12 @@
       "acao": "20ZV",
       "ptres": "81000562R",
       "favorecido": "80880107000100",
-      "processo": "-9",
+      "processo": "21000068145202382",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO A400)",
-      "empenhado": 419354.6,
-      "a_liquidar": 209677.3,
-      "liquidado_a_pagar": 209677.3,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -104498,12 +104702,12 @@
       "acao": "20ZV",
       "ptres": "81000562R",
       "favorecido": "76167717000194",
-      "processo": "-9",
+      "processo": "21000068235202373",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO A400)",
-      "empenhado": 146688.0,
-      "a_liquidar": 73344.0,
-      "liquidado_a_pagar": 73344.0,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -104600,12 +104804,12 @@
       "acao": "20ZV",
       "ptres": "I20230004",
       "favorecido": "94068277000108",
-      "processo": "-9",
+      "processo": "21000033225202317",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 129339.38,
-      "a_liquidar": 64669.69,
-      "liquidado_a_pagar": 64669.69,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -104889,12 +105093,12 @@
       "acao": "20ZV",
       "ptres": "B71170006",
       "favorecido": "75741363000187",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 28811.4,
-      "a_liquidar": 14405.7,
-      "liquidado_a_pagar": 14405.7,
+      "processo": "21000048200202318",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -104906,12 +105110,12 @@
       "acao": "20ZV",
       "ptres": "B71170006",
       "favorecido": "75771261000104",
-      "processo": "-9",
+      "processo": "21000048219202364",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 115859.34,
-      "a_liquidar": 57929.67,
-      "liquidado_a_pagar": 57929.67,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -105008,12 +105212,12 @@
       "acao": "20ZV",
       "ptres": "B71170006",
       "favorecido": "76208842000103",
-      "processo": "-9",
+      "processo": "21000068399202309",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 95538.2,
-      "a_liquidar": 47769.1,
-      "liquidado_a_pagar": 47769.1,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -105144,12 +105348,12 @@
       "acao": "20ZV",
       "ptres": "B71170006",
       "favorecido": "78200110000194",
-      "processo": "-9",
+      "processo": "21000048841202372",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 190693.58,
-      "a_liquidar": 95346.79,
-      "liquidado_a_pagar": 95346.79,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -105195,12 +105399,12 @@
       "acao": "20ZV",
       "ptres": "B71170006",
       "favorecido": "80620172000105",
-      "processo": "-9",
+      "processo": "21000068391202334",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 88065.78,
-      "a_liquidar": 44032.89,
-      "liquidado_a_pagar": 44032.89,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -105263,12 +105467,12 @@
       "acao": "20ZV",
       "ptres": "B71170006",
       "favorecido": "95583555000110",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 220018.46,
-      "a_liquidar": 110009.23,
-      "liquidado_a_pagar": 110009.23,
+      "processo": "21000048611202311",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -105421,8 +105625,8 @@
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
       "empenhado": 5398629.42,
       "a_liquidar": 1578629.42,
-      "liquidado_a_pagar": 3820000.0,
-      "pago_acumulado": 0.0
+      "liquidado_a_pagar": 1578629.42,
+      "pago_acumulado": 2241370.58
     },
     {
       "tipo_recurso": "RAP001 (RAP_OUTRAS)",
@@ -105433,12 +105637,12 @@
       "acao": "20ZV",
       "ptres": "I28490003",
       "favorecido": "76404136000129",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 33024.52,
-      "a_liquidar": 16512.26,
-      "liquidado_a_pagar": 16512.26,
+      "processo": "21000068457202396",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -105603,12 +105807,12 @@
       "acao": "20ZV",
       "ptres": "81000562R",
       "favorecido": "95640520000175",
-      "processo": "-9",
+      "processo": "21000069912202371",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO A400)",
-      "empenhado": 112352.94,
-      "a_liquidar": 56176.47,
-      "liquidado_a_pagar": 56176.47,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -105671,12 +105875,12 @@
       "acao": "20ZV",
       "ptres": "81000562R",
       "favorecido": "01610390000184",
-      "processo": "-9",
+      "processo": "21000068661202315",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO A400)",
-      "empenhado": 211542.22,
-      "a_liquidar": 105771.11,
-      "liquidado_a_pagar": 105771.11,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -105807,12 +106011,12 @@
       "acao": "20ZV",
       "ptres": "71180014B",
       "favorecido": "10282945000105",
-      "processo": "-9",
+      "processo": "21000048712202384",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 46112.26,
-      "a_liquidar": 23056.13,
-      "liquidado_a_pagar": 23056.13,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -106011,12 +106215,12 @@
       "acao": "20ZV",
       "ptres": "B71170006",
       "favorecido": "95684544000126",
-      "processo": "-9",
+      "processo": "21000048669202357",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 36206.7,
-      "a_liquidar": 18103.35,
-      "liquidado_a_pagar": 18103.35,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -106164,12 +106368,12 @@
       "acao": "20ZV",
       "ptres": "81000562R",
       "favorecido": "13113626000156",
-      "processo": "-9",
+      "processo": "21000071259202318",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO A400)",
-      "empenhado": 56536.66,
-      "a_liquidar": 28268.33,
-      "liquidado_a_pagar": 28268.33,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -106351,12 +106555,12 @@
       "acao": "20ZV",
       "ptres": "B71170006",
       "favorecido": "76247360000154",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 124629.98,
-      "a_liquidar": 62314.99,
-      "liquidado_a_pagar": 62314.99,
+      "processo": "21000048365202390",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -106453,12 +106657,12 @@
       "acao": "20ZV",
       "ptres": "81000562R",
       "favorecido": "46634325000127",
-      "processo": "-9",
+      "processo": "21000072374202300",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO A400)",
-      "empenhado": 58769.24,
-      "a_liquidar": 29384.62,
-      "liquidado_a_pagar": 29384.62,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -106538,12 +106742,12 @@
       "acao": "20ZV",
       "ptres": "81000562R",
       "favorecido": "76205806000188",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO A400)",
-      "empenhado": 89261.74,
-      "a_liquidar": 44630.87,
-      "liquidado_a_pagar": 44630.87,
+      "processo": "21000073210202391",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -106725,12 +106929,12 @@
       "acao": "20ZV",
       "ptres": "81000562R",
       "favorecido": "76002658000102",
-      "processo": "-9",
+      "processo": "21000072810202332",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO A400)",
-      "empenhado": 201696.0,
-      "a_liquidar": 100848.0,
-      "liquidado_a_pagar": 100848.0,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -106844,12 +107048,12 @@
       "acao": "20ZV",
       "ptres": "81000562R",
       "favorecido": "82925025000160",
-      "processo": "-9",
+      "processo": "21000073865202360",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO A400)",
-      "empenhado": 2294.48,
-      "a_liquidar": 1147.24,
-      "liquidado_a_pagar": 1147.24,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -106963,12 +107167,12 @@
       "acao": "20ZV",
       "ptres": "81000562R",
       "favorecido": "75688366000102",
-      "processo": "-9",
+      "processo": "21000074193202318",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO A400)",
-      "empenhado": 133724.62,
-      "a_liquidar": 66862.31,
-      "liquidado_a_pagar": 66862.31,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -107830,12 +108034,12 @@
       "acao": "20ZV",
       "ptres": "20ZVP241",
       "favorecido": "82836057000190",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 410583.44,
-      "a_liquidar": 205291.72,
-      "liquidado_a_pagar": 205291.72,
+      "processo": "21000076294202315",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -107847,12 +108051,12 @@
       "acao": "20ZV",
       "ptres": "20ZVP241",
       "favorecido": "76105626000124",
-      "processo": "21000076747202311",
-      "contrato_planilha": NaN,
-      "departamento": NaN,
-      "empenhado": 0.0,
-      "a_liquidar": 0.0,
-      "liquidado_a_pagar": 0.0,
+      "processo": "-9",
+      "contrato_planilha": "COMPARTILHADA",
+      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
+      "empenhado": 195231.62,
+      "a_liquidar": 97615.81,
+      "liquidado_a_pagar": 97615.81,
       "pago_acumulado": 0.0
     },
     {
@@ -107932,12 +108136,12 @@
       "acao": "20ZV",
       "ptres": "20ZVP241",
       "favorecido": "95422986000102",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 195669.16,
-      "a_liquidar": 97834.58,
-      "liquidado_a_pagar": 97834.58,
+      "processo": "21000076770202306",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -108000,12 +108204,12 @@
       "acao": "20ZV",
       "ptres": "20ZVP241",
       "favorecido": "95780458000117",
-      "processo": "-9",
+      "processo": "21000076810202310",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 9200.0,
-      "a_liquidar": 4600.0,
-      "liquidado_a_pagar": 4600.0,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -108238,12 +108442,12 @@
       "acao": "20ZV",
       "ptres": "71180014B",
       "favorecido": "11097342000198",
-      "processo": "-9",
+      "processo": "21000068390202390",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 133693.06,
-      "a_liquidar": 66846.53,
-      "liquidado_a_pagar": 66846.53,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -108612,12 +108816,12 @@
       "acao": "20ZV",
       "ptres": "20ZVP241",
       "favorecido": "75845537000151",
-      "processo": "-9",
+      "processo": "21000080918202307",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 14640.46,
-      "a_liquidar": 7320.23,
-      "liquidado_a_pagar": 7320.23,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -109360,12 +109564,12 @@
       "acao": "20ZV",
       "ptres": "20ZVP241",
       "favorecido": "83102715000182",
-      "processo": "-9",
+      "processo": "21000087957202327",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 69687.86,
-      "a_liquidar": 34843.93,
-      "liquidado_a_pagar": 34843.93,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -109904,12 +110108,12 @@
       "acao": "20ZV",
       "ptres": "20ZVP241",
       "favorecido": "76950039000131",
-      "processo": "-9",
+      "processo": "21000092201202308",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 274823.52,
-      "a_liquidar": 137411.76,
-      "liquidado_a_pagar": 137411.76,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -110397,12 +110601,12 @@
       "acao": "20ZV",
       "ptres": "81000562R",
       "favorecido": "03505013000100",
-      "processo": "-9",
+      "processo": "21000092316202394",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO A400)",
-      "empenhado": 18867.92,
-      "a_liquidar": 9433.96,
-      "liquidado_a_pagar": 9433.96,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -110499,12 +110703,12 @@
       "acao": "20ZV",
       "ptres": "B71170006",
       "favorecido": "76408061000154",
-      "processo": "-9",
+      "processo": "21000048390202373",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 385268.82,
-      "a_liquidar": 192634.41,
-      "liquidado_a_pagar": 192634.41,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -110516,12 +110720,12 @@
       "acao": "20ZV",
       "ptres": "I20230004",
       "favorecido": "04208358000165",
-      "processo": "-9",
+      "processo": "21000033052202337",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 46806.28,
-      "a_liquidar": 23403.14,
-      "liquidado_a_pagar": 23403.14,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -110720,12 +110924,12 @@
       "acao": "20ZV",
       "ptres": "B71170006",
       "favorecido": "76105543000135",
-      "processo": "-9",
+      "processo": "21000048756202312",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 313413.64,
-      "a_liquidar": 156706.82,
-      "liquidado_a_pagar": 156706.82,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -110788,12 +110992,12 @@
       "acao": "20ZV",
       "ptres": "B71170006",
       "favorecido": "78200482000110",
-      "processo": "-9",
+      "processo": "21000048585202313",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 141266.32,
-      "a_liquidar": 70633.16,
-      "liquidado_a_pagar": 70633.16,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -110856,12 +111060,12 @@
       "acao": "20ZV",
       "ptres": "I20230004",
       "favorecido": "93539153000192",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 32306.28,
-      "a_liquidar": 16153.14,
-      "liquidado_a_pagar": 16153.14,
+      "processo": "21000033203202357",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -111026,12 +111230,12 @@
       "acao": "20ZV",
       "ptres": "I20230004",
       "favorecido": "91997056000118",
-      "processo": "-9",
+      "processo": "21000033187202301",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 12040.0,
-      "a_liquidar": 6020.0,
-      "liquidado_a_pagar": 6020.0,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -111077,12 +111281,12 @@
       "acao": "20ZV",
       "ptres": "B71170006",
       "favorecido": "76208495000100",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 249319.66,
-      "a_liquidar": 124659.83,
-      "liquidado_a_pagar": 124659.83,
+      "processo": "21000048705202382",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -111145,12 +111349,12 @@
       "acao": "20ZV",
       "ptres": "B71170006",
       "favorecido": "76167717000194",
-      "processo": "-9",
+      "processo": "21000048301202399",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 235000.0,
-      "a_liquidar": 117500.0,
-      "liquidado_a_pagar": 117500.0,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -111179,12 +111383,12 @@
       "acao": "20ZV",
       "ptres": "I38010013",
       "favorecido": "36388445000138",
-      "processo": "-9",
+      "processo": "21000032888202314",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 388881.08,
-      "a_liquidar": 194440.54,
-      "liquidado_a_pagar": 194440.54,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -111196,12 +111400,12 @@
       "acao": "20ZV",
       "ptres": "I32980002",
       "favorecido": "87613048000153",
-      "processo": "-9",
+      "processo": "21000033679202398",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 0.5,
-      "a_liquidar": 0.25,
-      "liquidado_a_pagar": 0.25,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -111213,12 +111417,12 @@
       "acao": "20ZV",
       "ptres": "I20230004",
       "favorecido": "88225149000110",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 98787.3,
-      "a_liquidar": 49393.65,
-      "liquidado_a_pagar": 49393.65,
+      "processo": "21000033298202317",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -111247,12 +111451,12 @@
       "acao": "20ZV",
       "ptres": "B71170006",
       "favorecido": "76402882000183",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 143990.54,
-      "a_liquidar": 71995.27,
-      "liquidado_a_pagar": 71995.27,
+      "processo": "21000048384202316",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -111281,12 +111485,12 @@
       "acao": "20ZV",
       "ptres": "B71170006",
       "favorecido": "76978519000100",
-      "processo": "-9",
+      "processo": "21000048418202372",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 39294.76,
-      "a_liquidar": 19647.38,
-      "liquidado_a_pagar": 19647.38,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -111366,12 +111570,12 @@
       "acao": "20ZV",
       "ptres": "81000562R",
       "favorecido": "05830872000109",
-      "processo": "-9",
+      "processo": "21000050386202375",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO A400)",
-      "empenhado": 163563.12,
-      "a_liquidar": 81781.56,
-      "liquidado_a_pagar": 81781.56,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -111842,12 +112046,12 @@
       "acao": "20ZV",
       "ptres": "81000562R",
       "favorecido": "75771253000168",
-      "processo": "-9",
+      "processo": "21000050468202310",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO A400)",
-      "empenhado": 5033.32,
-      "a_liquidar": 2516.66,
-      "liquidado_a_pagar": 2516.66,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -111893,12 +112097,12 @@
       "acao": "20ZV",
       "ptres": "81000562R",
       "favorecido": "95639472000103",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO A400)",
-      "empenhado": 184397.1,
-      "a_liquidar": 92198.55,
-      "liquidado_a_pagar": 92198.55,
+      "processo": "21000050626202331",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -111978,12 +112182,12 @@
       "acao": "20ZV",
       "ptres": "I41680005",
       "favorecido": "87613097000196",
-      "processo": "-9",
+      "processo": "21000033598202398",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 33414.4,
-      "a_liquidar": 16707.2,
-      "liquidado_a_pagar": 16707.2,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -112012,12 +112216,12 @@
       "acao": "20ZV",
       "ptres": "I39770007",
       "favorecido": "44547305000193",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 98146.06,
-      "a_liquidar": 49073.03,
-      "liquidado_a_pagar": 49073.03,
+      "processo": "21000032904202379",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -112216,12 +112420,12 @@
       "acao": "20ZV",
       "ptres": "B71170006",
       "favorecido": "95640132000194",
-      "processo": "-9",
+      "processo": "21000048657202322",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 210676.84,
-      "a_liquidar": 105338.42,
-      "liquidado_a_pagar": 105338.42,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -112250,12 +112454,12 @@
       "acao": "20ZV",
       "ptres": "B71170006",
       "favorecido": "76950021000130",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 237103.44,
-      "a_liquidar": 118551.72,
-      "liquidado_a_pagar": 118551.72,
+      "processo": "21000048397202395",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -112488,12 +112692,12 @@
       "acao": "20ZV",
       "ptres": "81000562R",
       "favorecido": "28812972000108",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO A400)",
-      "empenhado": 28156.88,
-      "a_liquidar": 14078.44,
-      "liquidado_a_pagar": 14078.44,
+      "processo": "21000047243202386",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -113253,12 +113457,12 @@
       "acao": "20ZV",
       "ptres": "I41820006S",
       "favorecido": "04144168000121",
-      "processo": "-9",
+      "processo": "21000043156202350",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 192954.5,
-      "a_liquidar": 96477.25,
-      "liquidado_a_pagar": 96477.25,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -113457,12 +113661,12 @@
       "acao": "20ZV",
       "ptres": "71180014B",
       "favorecido": "10091494000110",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 63591.22,
-      "a_liquidar": 31795.61,
-      "liquidado_a_pagar": 31795.61,
+      "processo": "21000048719202304",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -113627,12 +113831,12 @@
       "acao": "20ZV",
       "ptres": "30770003I",
       "favorecido": "89971782000110",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 58282.64,
-      "a_liquidar": 29141.32,
-      "liquidado_a_pagar": 29141.32,
+      "processo": "21000033575202383",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -113678,12 +113882,12 @@
       "acao": "20ZV",
       "ptres": "81000562R",
       "favorecido": "18338202000103",
-      "processo": "-9",
+      "processo": "21000047235202330",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO A400)",
-      "empenhado": 287085.66,
-      "a_liquidar": 143542.83,
-      "liquidado_a_pagar": 143542.83,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -113712,12 +113916,12 @@
       "acao": "20ZV",
       "ptres": "81000562R",
       "favorecido": "03503612000195",
-      "processo": "21000050369202338",
+      "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO A400)",
-      "empenhado": 0.0,
-      "a_liquidar": 0.0,
-      "liquidado_a_pagar": 0.0,
+      "empenhado": 927714.28,
+      "a_liquidar": 463857.14,
+      "liquidado_a_pagar": 463857.14,
       "pago_acumulado": 0.0
     },
     {
@@ -113797,12 +114001,12 @@
       "acao": "20ZV",
       "ptres": "I32980002",
       "favorecido": "04217901000190",
-      "processo": "21000033619202375",
+      "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 0.0,
-      "a_liquidar": 0.0,
-      "liquidado_a_pagar": 0.0,
+      "empenhado": 3255.68,
+      "a_liquidar": 1627.84,
+      "liquidado_a_pagar": 1627.84,
       "pago_acumulado": 0.0
     },
     {
@@ -113899,12 +114103,12 @@
       "acao": "20ZV",
       "ptres": "B71170006",
       "favorecido": "75654566000136",
-      "processo": "-9",
+      "processo": "21000048138202364",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 735852.62,
-      "a_liquidar": 367926.31,
-      "liquidado_a_pagar": 367926.31,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -113916,12 +114120,12 @@
       "acao": "20ZV",
       "ptres": "I20230004",
       "favorecido": "04219343000100",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 16664.42,
-      "a_liquidar": 8332.21,
-      "liquidado_a_pagar": 8332.21,
+      "processo": "21000033066202351",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -114052,12 +114256,12 @@
       "acao": "20ZV",
       "ptres": "81000562R",
       "favorecido": "01609404000140",
-      "processo": "-9",
+      "processo": "21000064182202311",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO A400)",
-      "empenhado": 102299.56,
-      "a_liquidar": 51149.78,
-      "liquidado_a_pagar": 51149.78,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -114103,12 +114307,12 @@
       "acao": "20ZV",
       "ptres": "I20230004",
       "favorecido": "88541354000194",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 131138.48,
-      "a_liquidar": 65569.24,
-      "liquidado_a_pagar": 65569.24,
+      "processo": "21000033143202372",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -114477,12 +114681,12 @@
       "acao": "20ZV",
       "ptres": "81000562R",
       "favorecido": "13810841000106",
-      "processo": "-9",
+      "processo": "21000053258202383",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO A400)",
-      "empenhado": 230345.14,
-      "a_liquidar": 115172.57,
-      "liquidado_a_pagar": 115172.57,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -114664,12 +114868,12 @@
       "acao": "20ZV",
       "ptres": "B71170006",
       "favorecido": "76235761000194",
-      "processo": "-9",
+      "processo": "21000048363202309",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 183813.86,
-      "a_liquidar": 91906.93,
-      "liquidado_a_pagar": 91906.93,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -114868,12 +115072,12 @@
       "acao": "20ZV",
       "ptres": "81000562R",
       "favorecido": "02320406000187",
-      "processo": "-9",
+      "processo": "21000053292202358",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO A400)",
-      "empenhado": 265360.76,
-      "a_liquidar": 132680.38,
-      "liquidado_a_pagar": 132680.38,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -115259,12 +115463,12 @@
       "acao": "20ZV",
       "ptres": "I32980002",
       "favorecido": "94706033000103",
-      "processo": "-9",
+      "processo": "21000033961202375",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 75310.06,
-      "a_liquidar": 37655.03,
-      "liquidado_a_pagar": 37655.03,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -115412,12 +115616,12 @@
       "acao": "20ZV",
       "ptres": "81000562R",
       "favorecido": "18602037000155",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO A400)",
-      "empenhado": 51182.68,
-      "a_liquidar": 25591.34,
-      "liquidado_a_pagar": 25591.34,
+      "processo": "21000050861202311",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -115432,8 +115636,8 @@
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO A400)",
-      "empenhado": 1604400.0,
-      "a_liquidar": 802200.0,
+      "empenhado": 1312084.8,
+      "a_liquidar": 509884.8,
       "liquidado_a_pagar": 802200.0,
       "pago_acumulado": 0.0
     },
@@ -115973,12 +116177,12 @@
       "acao": "20ZV",
       "ptres": "81000562R",
       "favorecido": "46585964000140",
-      "processo": "-9",
+      "processo": "21000050737202348",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO A400)",
-      "empenhado": 30300.0,
-      "a_liquidar": 15150.0,
-      "liquidado_a_pagar": 15150.0,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -116075,12 +116279,12 @@
       "acao": "20ZV",
       "ptres": "B71170006",
       "favorecido": "77816510000166",
-      "processo": "-9",
+      "processo": "21000048572202344",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 57788.64,
-      "a_liquidar": 28894.32,
-      "liquidado_a_pagar": 28894.32,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -116177,12 +116381,12 @@
       "acao": "20ZV",
       "ptres": "I36460011",
       "favorecido": "76002674000197",
-      "processo": "-9",
+      "processo": "21000033028202306",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 177328.28,
-      "a_liquidar": 88664.14,
-      "liquidado_a_pagar": 88664.14,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -116194,12 +116398,12 @@
       "acao": "20ZV",
       "ptres": "B71260010S",
       "favorecido": "83102640000130",
-      "processo": "-9",
+      "processo": "21000045416202321",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 60400.0,
-      "a_liquidar": 30200.0,
-      "liquidado_a_pagar": 30200.0,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -116500,12 +116704,12 @@
       "acao": "20ZV",
       "ptres": "I39770007",
       "favorecido": "49345911000140",
-      "processo": "-9",
+      "processo": "21000032910202326",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 283606.06,
-      "a_liquidar": 141803.03,
-      "liquidado_a_pagar": 141803.03,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -116585,12 +116789,12 @@
       "acao": "20ZV",
       "ptres": "B71170006",
       "favorecido": "76290683000120",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 138387.84,
-      "a_liquidar": 69193.92,
-      "liquidado_a_pagar": 69193.92,
+      "processo": "21000048379202311",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -116894,9 +117098,9 @@
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO A400)",
-      "empenhado": 82092.0,
-      "a_liquidar": 41046.0,
-      "liquidado_a_pagar": 41046.0,
+      "empenhado": 15854.74,
+      "a_liquidar": 7927.37,
+      "liquidado_a_pagar": 7927.37,
       "pago_acumulado": 0.0
     },
     {
@@ -117452,12 +117656,12 @@
       "acao": "20ZV",
       "ptres": "I42790010",
       "favorecido": "03568433000136",
-      "processo": "-9",
+      "processo": "21000017241202443",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 323021.86,
-      "a_liquidar": 161510.93,
-      "liquidado_a_pagar": 161510.93,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -117826,12 +118030,12 @@
       "acao": "20ZV",
       "ptres": "I20230008",
       "favorecido": "01611538000103",
-      "processo": "-9",
+      "processo": "21000019196202461",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 89233.36,
-      "a_liquidar": 44616.68,
-      "liquidado_a_pagar": 44616.68,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -117860,12 +118064,12 @@
       "acao": "20ZV",
       "ptres": "I20230008",
       "favorecido": "87613386000195",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 133958.86,
-      "a_liquidar": 66979.43,
-      "liquidado_a_pagar": 66979.43,
+      "processo": "21000019221202415",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -117984,8 +118188,8 @@
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
       "empenhado": 598010.35,
       "a_liquidar": 25010.35,
-      "liquidado_a_pagar": 573000.0,
-      "pago_acumulado": 0.0
+      "liquidado_a_pagar": 25010.35,
+      "pago_acumulado": 547989.65
     },
     {
       "tipo_recurso": "RAP001 (RAP_OUTRAS)",
@@ -118013,12 +118217,12 @@
       "acao": "20ZV",
       "ptres": "I32980002",
       "favorecido": "94577509000145",
-      "processo": "-9",
+      "processo": "21000019192202483",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 58814.16,
-      "a_liquidar": 29407.08,
-      "liquidado_a_pagar": 29407.08,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -118047,12 +118251,12 @@
       "acao": "20ZV",
       "ptres": "I30200007",
       "favorecido": "92871466000180",
-      "processo": "-9",
+      "processo": "21000019163202411",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 143984.6,
-      "a_liquidar": 71992.3,
-      "liquidado_a_pagar": 71992.3,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -118149,12 +118353,12 @@
       "acao": "20ZV",
       "ptres": "I32980002",
       "favorecido": "94706033000103",
-      "processo": "-9",
+      "processo": "21000020568202401",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 14759.1,
-      "a_liquidar": 7379.55,
-      "liquidado_a_pagar": 7379.55,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -118234,12 +118438,12 @@
       "acao": "20ZV",
       "ptres": "I20230008",
       "favorecido": "88186754000129",
-      "processo": "-9",
+      "processo": "21000020453202416",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 91417.28,
-      "a_liquidar": 45708.64,
-      "liquidado_a_pagar": 45708.64,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -118268,12 +118472,12 @@
       "acao": "20ZV",
       "ptres": "I20230008",
       "favorecido": "92411933000190",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 22813.88,
-      "a_liquidar": 11406.94,
-      "liquidado_a_pagar": 11406.94,
+      "processo": "21000020449202440",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -118319,12 +118523,12 @@
       "acao": "20ZV",
       "ptres": "I20230008",
       "favorecido": "89030639000123",
-      "processo": "21000020429202479",
+      "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 0.0,
-      "a_liquidar": 0.0,
-      "liquidado_a_pagar": 0.0,
+      "empenhado": 113933.9,
+      "a_liquidar": 56966.95,
+      "liquidado_a_pagar": 56966.95,
       "pago_acumulado": 0.0
     },
     {
@@ -118336,12 +118540,12 @@
       "acao": "20ZV",
       "ptres": "I20230008",
       "favorecido": "87613576000102",
-      "processo": "-9",
+      "processo": "21000020424202446",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 133308.88,
-      "a_liquidar": 66654.44,
-      "liquidado_a_pagar": 66654.44,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -118370,12 +118574,12 @@
       "acao": "20ZV",
       "ptres": "I20230008",
       "favorecido": "04216419000136",
-      "processo": "21000020417202444",
+      "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 0.0,
-      "a_liquidar": 0.0,
-      "liquidado_a_pagar": 0.0,
+      "empenhado": 95500.0,
+      "a_liquidar": 47750.0,
+      "liquidado_a_pagar": 47750.0,
       "pago_acumulado": 0.0
     },
     {
@@ -118421,12 +118625,12 @@
       "acao": "20ZV",
       "ptres": "I32980002",
       "favorecido": "88830609000139",
-      "processo": "-9",
+      "processo": "21000020399202409",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 0.14,
-      "a_liquidar": 0.07,
-      "liquidado_a_pagar": 0.07,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -118472,12 +118676,12 @@
       "acao": "20ZV",
       "ptres": "I30200007",
       "favorecido": "91103093000135",
-      "processo": "-9",
+      "processo": "21000020390202490",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 159340.62,
-      "a_liquidar": 79670.31,
-      "liquidado_a_pagar": 79670.31,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -118489,12 +118693,12 @@
       "acao": "20ZV",
       "ptres": "I20230008",
       "favorecido": "94704103000186",
-      "processo": "-9",
+      "processo": "21000020348202479",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 202177.84,
-      "a_liquidar": 101088.92,
-      "liquidado_a_pagar": 101088.92,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -118676,12 +118880,12 @@
       "acao": "20ZV",
       "ptres": "B71260005",
       "favorecido": "82562893000123",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 26582.0,
-      "a_liquidar": 13291.0,
-      "liquidado_a_pagar": 13291.0,
+      "processo": "21000020433202437",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -118727,12 +118931,12 @@
       "acao": "20ZV",
       "ptres": "B71260005",
       "favorecido": "83102665000133",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 1.0,
-      "a_liquidar": 0.5,
-      "liquidado_a_pagar": 0.5,
+      "processo": "21000020305202493",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -118744,12 +118948,12 @@
       "acao": "20ZV",
       "ptres": "B71260005",
       "favorecido": "83102640000130",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 204529.16,
-      "a_liquidar": 102264.58,
-      "liquidado_a_pagar": 102264.58,
+      "processo": "21000020301202413",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -118948,12 +119152,12 @@
       "acao": "20ZV",
       "ptres": "B71170014",
       "favorecido": "76208834000159",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 21232.3,
-      "a_liquidar": 10616.15,
-      "liquidado_a_pagar": 10616.15,
+      "processo": "21000019901202421",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -119101,12 +119305,12 @@
       "acao": "20ZV",
       "ptres": "B71170014",
       "favorecido": "95587648000112",
-      "processo": "-9",
+      "processo": "21000020236202418",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 138548.14,
-      "a_liquidar": 69274.07,
-      "liquidado_a_pagar": 69274.07,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -119118,12 +119322,12 @@
       "acao": "20ZV",
       "ptres": "B71260005",
       "favorecido": "80913031000172",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 82840.96,
-      "a_liquidar": 41420.48,
-      "liquidado_a_pagar": 41420.48,
+      "processo": "21000020414202419",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -119560,12 +119764,12 @@
       "acao": "20ZV",
       "ptres": "I42790010",
       "favorecido": "03434792000109",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 22507.52,
-      "a_liquidar": 11253.76,
-      "liquidado_a_pagar": 11253.76,
+      "processo": "21000021064202408",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -119577,12 +119781,12 @@
       "acao": "20ZV",
       "ptres": "I20230008",
       "favorecido": "87613162000183",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 202389.9,
-      "a_liquidar": 101194.95,
-      "liquidado_a_pagar": 101194.95,
+      "processo": "21000021819202466",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -119611,12 +119815,12 @@
       "acao": "20ZV",
       "ptres": "I20230008",
       "favorecido": "01611828000149",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 29309.0,
-      "a_liquidar": 14654.5,
-      "liquidado_a_pagar": 14654.5,
+      "processo": "21000021140202477",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -119662,12 +119866,12 @@
       "acao": "20ZV",
       "ptres": "I20230008",
       "favorecido": "91693309000160",
-      "processo": "-9",
+      "processo": "21000021179202494",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 98863.28,
-      "a_liquidar": 49431.64,
-      "liquidado_a_pagar": 49431.64,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -120121,12 +120325,12 @@
       "acao": "20ZV",
       "ptres": "B71170014",
       "favorecido": "95587770000199",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 1982.7,
-      "a_liquidar": 991.35,
-      "liquidado_a_pagar": 991.35,
+      "processo": "21000022277202449",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -120240,12 +120444,12 @@
       "acao": "20ZV",
       "ptres": "B71170014",
       "favorecido": "76205970000195",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 130792.42,
-      "a_liquidar": 65396.21,
-      "liquidado_a_pagar": 65396.21,
+      "processo": "21000021901202491",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -120274,12 +120478,12 @@
       "acao": "20ZV",
       "ptres": "B71170014",
       "favorecido": "76282664000152",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 254650.24,
-      "a_liquidar": 127325.12,
-      "liquidado_a_pagar": 127325.12,
+      "processo": "21000021696202463",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -120461,12 +120665,12 @@
       "acao": "20ZV",
       "ptres": "B71170014",
       "favorecido": "76205665000101",
-      "processo": "-9",
+      "processo": "21000021518202432",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 169716.12,
-      "a_liquidar": 84858.06,
-      "liquidado_a_pagar": 84858.06,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -120563,12 +120767,12 @@
       "acao": "20ZV",
       "ptres": "I26860006",
       "favorecido": "84306737000127",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 57951.52,
-      "a_liquidar": 28975.76,
-      "liquidado_a_pagar": 28975.76,
+      "processo": "21000020461202454",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -120648,12 +120852,12 @@
       "acao": "20ZV",
       "ptres": "B71170014",
       "favorecido": "95589255000148",
-      "processo": "21000020658202493",
-      "contrato_planilha": NaN,
-      "departamento": NaN,
-      "empenhado": 0.0,
-      "a_liquidar": 0.0,
-      "liquidado_a_pagar": 0.0,
+      "processo": "-9",
+      "contrato_planilha": "COMPARTILHADA",
+      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
+      "empenhado": 30569.9,
+      "a_liquidar": 15284.95,
+      "liquidado_a_pagar": 15284.95,
       "pago_acumulado": 0.0
     },
     {
@@ -120835,12 +121039,12 @@
       "acao": "20ZV",
       "ptres": "B71140004",
       "favorecido": "20356747000194",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 60422.74,
-      "a_liquidar": 30211.37,
-      "liquidado_a_pagar": 30211.37,
+      "processo": "21000023328202450",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -122042,12 +122246,12 @@
       "acao": "20ZV",
       "ptres": "B71260005",
       "favorecido": "95990198000104",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 257147.7,
-      "a_liquidar": 128573.85,
-      "liquidado_a_pagar": 128573.85,
+      "processo": "21000022784202482",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -123492,8 +123696,8 @@
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
       "empenhado": 66881231.0,
       "a_liquidar": 23356231.0,
-      "liquidado_a_pagar": 43525000.0,
-      "pago_acumulado": 0.0
+      "liquidado_a_pagar": 23356231.0,
+      "pago_acumulado": 20168769.0
     },
     {
       "tipo_recurso": "RAP001 (RAP_OUTRAS)",
@@ -123657,12 +123861,12 @@
       "acao": "20ZV",
       "ptres": "B71170014",
       "favorecido": "75825828000188",
-      "processo": "-9",
+      "processo": "21000025177202474",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 145969.92,
-      "a_liquidar": 72984.96,
-      "liquidado_a_pagar": 72984.96,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -123759,12 +123963,12 @@
       "acao": "20ZV",
       "ptres": "B71170006",
       "favorecido": "76950021000130",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 340861.54,
-      "a_liquidar": 170430.77,
-      "liquidado_a_pagar": 170430.77,
+      "processo": "21000019886202411",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -124864,12 +125068,12 @@
       "acao": "20ZV",
       "ptres": "B71170014",
       "favorecido": "76205665000101",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 194641.28,
-      "a_liquidar": 97320.64,
-      "liquidado_a_pagar": 97320.64,
+      "processo": "21000025975202404",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -126207,12 +126411,12 @@
       "acao": "20ZV",
       "ptres": "B71170006",
       "favorecido": "75741363000187",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 15542.92,
-      "a_liquidar": 7771.46,
-      "liquidado_a_pagar": 7771.46,
+      "processo": "21000028382202491",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -126275,12 +126479,12 @@
       "acao": "20ZV",
       "ptres": "B71170006",
       "favorecido": "76285345000109",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 1246.2,
-      "a_liquidar": 623.1,
-      "liquidado_a_pagar": 623.1,
+      "processo": "21000028384202481",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -126377,12 +126581,12 @@
       "acao": "20ZV",
       "ptres": "B71260005",
       "favorecido": "83102673000180",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 108361.24,
-      "a_liquidar": 54180.62,
-      "liquidado_a_pagar": 54180.62,
+      "processo": "21000030865202456",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -129935,8 +130139,8 @@
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
       "empenhado": 3077742.35,
       "a_liquidar": 1368292.35,
-      "liquidado_a_pagar": 1709450.0,
-      "pago_acumulado": 0.0
+      "liquidado_a_pagar": 1368292.35,
+      "pago_acumulado": 341157.65
     },
     {
       "tipo_recurso": "RAP001 (RAP_OUTRAS)",
@@ -132298,8 +132502,8 @@
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
       "empenhado": 285545.0,
       "a_liquidar": 0.0,
-      "liquidado_a_pagar": 285545.0,
-      "pago_acumulado": 0.0
+      "liquidado_a_pagar": 0.0,
+      "pago_acumulado": 285545.0
     },
     {
       "tipo_recurso": "RAP001 (RAP_OUTRAS)",
@@ -135749,8 +135953,8 @@
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
       "empenhado": 620750.0,
       "a_liquidar": 0.0,
-      "liquidado_a_pagar": 620750.0,
-      "pago_acumulado": 0.0
+      "liquidado_a_pagar": 0.0,
+      "pago_acumulado": 620750.0
     },
     {
       "tipo_recurso": "RAP001 (RAP_OUTRAS)",
@@ -136055,8 +136259,8 @@
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
       "empenhado": 826075.0,
       "a_liquidar": 0.0,
-      "liquidado_a_pagar": 826075.0,
-      "pago_acumulado": 0.0
+      "liquidado_a_pagar": 0.0,
+      "pago_acumulado": 826075.0
     },
     {
       "tipo_recurso": "RAP001 (RAP_OUTRAS)",
@@ -136106,8 +136310,8 @@
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
       "empenhado": 1643508.05,
       "a_liquidar": 382908.05,
-      "liquidado_a_pagar": 436577.79,
-      "pago_acumulado": 824022.21
+      "liquidado_a_pagar": 382908.05,
+      "pago_acumulado": 877691.95
     },
     {
       "tipo_recurso": "RAP001 (RAP_OUTRAS)",
@@ -136123,8 +136327,8 @@
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
       "empenhado": 410190.67,
       "a_liquidar": 123690.67,
-      "liquidado_a_pagar": 286500.0,
-      "pago_acumulado": 0.0
+      "liquidado_a_pagar": 123690.67,
+      "pago_acumulado": 162809.33
     },
     {
       "tipo_recurso": "RAP001 (RAP_OUTRAS)",
@@ -136514,8 +136718,8 @@
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
       "empenhado": 477500.0,
       "a_liquidar": 0.0,
-      "liquidado_a_pagar": 477500.0,
-      "pago_acumulado": 0.0
+      "liquidado_a_pagar": 0.0,
+      "pago_acumulado": 477500.0
     },
     {
       "tipo_recurso": "RAP001 (RAP_OUTRAS)",
@@ -136854,8 +137058,8 @@
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
       "empenhado": 1126932.04,
       "a_liquidar": 171932.04,
-      "liquidado_a_pagar": 955000.0,
-      "pago_acumulado": 0.0
+      "liquidado_a_pagar": 171932.04,
+      "pago_acumulado": 783067.96
     },
     {
       "tipo_recurso": "RAP001 (RAP_OUTRAS)",
@@ -136871,8 +137075,8 @@
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
       "empenhado": 980074.95,
       "a_liquidar": 25074.95,
-      "liquidado_a_pagar": 955000.0,
-      "pago_acumulado": 0.0
+      "liquidado_a_pagar": 25074.95,
+      "pago_acumulado": 929925.05
     },
     {
       "tipo_recurso": "RAP001 (RAP_OUTRAS)",
@@ -137211,8 +137415,8 @@
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
       "empenhado": 239404.77,
       "a_liquidar": 19754.77,
-      "liquidado_a_pagar": 219650.0,
-      "pago_acumulado": 0.0
+      "liquidado_a_pagar": 19754.77,
+      "pago_acumulado": 199895.23
     },
     {
       "tipo_recurso": "RAP001 (RAP_OUTRAS)",
@@ -137228,8 +137432,8 @@
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
       "empenhado": 266081.57,
       "a_liquidar": 46431.57,
-      "liquidado_a_pagar": 219650.0,
-      "pago_acumulado": 0.0
+      "liquidado_a_pagar": 46431.57,
+      "pago_acumulado": 173218.43
     },
     {
       "tipo_recurso": "RAP001 (RAP_OUTRAS)",
@@ -137772,8 +137976,8 @@
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
       "empenhado": 541245.23,
       "a_liquidar": 144902.08,
-      "liquidado_a_pagar": 396343.15,
-      "pago_acumulado": 0.0
+      "liquidado_a_pagar": 144902.08,
+      "pago_acumulado": 251441.07
     },
     {
       "tipo_recurso": "RAP001 (RAP_OUTRAS)",
@@ -138078,8 +138282,8 @@
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
       "empenhado": 523924.29,
       "a_liquidar": 114.29,
-      "liquidado_a_pagar": 523810.0,
-      "pago_acumulado": 0.0
+      "liquidado_a_pagar": 114.29,
+      "pago_acumulado": 523695.71
     },
     {
       "tipo_recurso": "RAP001 (RAP_OUTRAS)",
@@ -138095,8 +138299,8 @@
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
       "empenhado": 669949.57,
       "a_liquidar": 9.57,
-      "liquidado_a_pagar": 669940.0,
-      "pago_acumulado": 0.0
+      "liquidado_a_pagar": 9.57,
+      "pago_acumulado": 669930.43
     },
     {
       "tipo_recurso": "RAP001 (RAP_OUTRAS)",
@@ -138622,8 +138826,8 @@
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
       "empenhado": 994791.67,
       "a_liquidar": 39791.67,
-      "liquidado_a_pagar": 955000.0,
-      "pago_acumulado": 0.0
+      "liquidado_a_pagar": 39791.67,
+      "pago_acumulado": 915208.33
     },
     {
       "tipo_recurso": "RAP001 (RAP_OUTRAS)",
@@ -139795,8 +139999,8 @@
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
       "empenhado": 294620.43,
       "a_liquidar": 55870.43,
-      "liquidado_a_pagar": 238750.0,
-      "pago_acumulado": 0.0
+      "liquidado_a_pagar": 55870.43,
+      "pago_acumulado": 182879.57
     },
     {
       "tipo_recurso": "RAP001 (RAP_OUTRAS)",
@@ -140288,8 +140492,8 @@
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
       "empenhado": 476121.12,
       "a_liquidar": 79777.97,
-      "liquidado_a_pagar": 396343.15,
-      "pago_acumulado": 0.0
+      "liquidado_a_pagar": 79777.97,
+      "pago_acumulado": 316565.18
     },
     {
       "tipo_recurso": "RAP001 (RAP_OUTRAS)",
@@ -140407,8 +140611,8 @@
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
       "empenhado": 1001856.61,
       "a_liquidar": 46856.61,
-      "liquidado_a_pagar": 955000.0,
-      "pago_acumulado": 0.0
+      "liquidado_a_pagar": 46856.61,
+      "pago_acumulado": 908143.39
     },
     {
       "tipo_recurso": "RAP001 (RAP_OUTRAS)",
@@ -141801,8 +142005,8 @@
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
       "empenhado": 823118.47,
       "a_liquidar": 200293.25,
-      "liquidado_a_pagar": 622825.22,
-      "pago_acumulado": 0.0
+      "liquidado_a_pagar": 200293.25,
+      "pago_acumulado": 422531.97
     },
     {
       "tipo_recurso": "RAP001 (RAP_OUTRAS)",
@@ -142802,8 +143006,8 @@
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 1000000.0,
-      "a_liquidar": 500000.0,
+      "empenhado": 521784.96,
+      "a_liquidar": 21784.96,
       "liquidado_a_pagar": 500000.0,
       "pago_acumulado": 0.0
     },
@@ -143788,8 +143992,8 @@
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 553936.3,
-      "a_liquidar": 157593.15,
+      "empenhado": 450734.25,
+      "a_liquidar": 54391.1,
       "liquidado_a_pagar": 396343.15,
       "pago_acumulado": 0.0
     },
@@ -143807,8 +144011,8 @@
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
       "empenhado": 504247.93,
       "a_liquidar": 26747.93,
-      "liquidado_a_pagar": 477500.0,
-      "pago_acumulado": 0.0
+      "liquidado_a_pagar": 26747.93,
+      "pago_acumulado": 450752.07
     },
     {
       "tipo_recurso": "RAP001 (RAP_OUTRAS)",
@@ -143909,8 +144113,8 @@
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
       "empenhado": 729552.6,
       "a_liquidar": 143723.13,
-      "liquidado_a_pagar": 585829.47,
-      "pago_acumulado": 0.0
+      "liquidado_a_pagar": 143723.13,
+      "pago_acumulado": 442106.34
     },
     {
       "tipo_recurso": "RAP001 (RAP_OUTRAS)",
@@ -145354,8 +145558,8 @@
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
       "empenhado": 219650.0,
       "a_liquidar": 0.0,
-      "liquidado_a_pagar": 219650.0,
-      "pago_acumulado": 0.0
+      "liquidado_a_pagar": 0.0,
+      "pago_acumulado": 219650.0
     },
     {
       "tipo_recurso": "RAP001 (RAP_OUTRAS)",
@@ -147479,8 +147683,8 @@
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
       "empenhado": 339749.78,
       "a_liquidar": 34149.78,
-      "liquidado_a_pagar": 305600.0,
-      "pago_acumulado": 0.0
+      "liquidado_a_pagar": 34149.78,
+      "pago_acumulado": 271450.22
     },
     {
       "tipo_recurso": "RAP001 (RAP_OUTRAS)",
@@ -147496,8 +147700,8 @@
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
       "empenhado": 696899.49,
       "a_liquidar": 173725.66,
-      "liquidado_a_pagar": 523173.83,
-      "pago_acumulado": 0.0
+      "liquidado_a_pagar": 173725.66,
+      "pago_acumulado": 349448.17
     },
     {
       "tipo_recurso": "RAP001 (RAP_OUTRAS)",
@@ -147785,8 +147989,8 @@
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
       "empenhado": 523173.83,
       "a_liquidar": 0.0,
-      "liquidado_a_pagar": 523173.83,
-      "pago_acumulado": 0.0
+      "liquidado_a_pagar": 0.0,
+      "pago_acumulado": 523173.83
     },
     {
       "tipo_recurso": "RAP001 (RAP_OUTRAS)",
@@ -154243,8 +154447,8 @@
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 2147500.0,
-      "a_liquidar": 429500.0,
+      "empenhado": 1718000.0,
+      "a_liquidar": 0.0,
       "liquidado_a_pagar": 1718000.0,
       "pago_acumulado": 0.0
     },
@@ -154260,8 +154464,8 @@
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 2100000.0,
-      "a_liquidar": 420000.0,
+      "empenhado": 1680000.0,
+      "a_liquidar": 0.0,
       "liquidado_a_pagar": 1680000.0,
       "pago_acumulado": 0.0
     },
@@ -155178,8 +155382,8 @@
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO 0000)",
-      "empenhado": 153375.0,
-      "a_liquidar": 51125.0,
+      "empenhado": 102250.0,
+      "a_liquidar": 0.0,
       "liquidado_a_pagar": 51125.0,
       "pago_acumulado": 51125.0
     },
@@ -156178,12 +156382,12 @@
       "acao": "20ZV",
       "ptres": "R81000652",
       "favorecido": "08079915000146",
-      "processo": "-9",
+      "processo": "446302021",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
-      "empenhado": 2292000.0,
-      "a_liquidar": 1146000.0,
-      "liquidado_a_pagar": 1146000.0,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -159187,12 +159391,12 @@
       "acao": "20ZV",
       "ptres": "DP11258",
       "favorecido": "04056230000123",
-      "processo": "-9",
-      "contrato_planilha": NaN,
-      "departamento": NaN,
-      "empenhado": 0.0,
-      "a_liquidar": 0.0,
-      "liquidado_a_pagar": 0.0,
+      "processo": "308342022",
+      "contrato_planilha": "COMPARTILHADA",
+      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
+      "empenhado": 5730000.0,
+      "a_liquidar": 2865000.0,
+      "liquidado_a_pagar": 2865000.0,
       "pago_acumulado": 0.0
     },
     {
@@ -159952,12 +160156,12 @@
       "acao": "20ZV",
       "ptres": "DP11258",
       "favorecido": "22981427000150",
-      "processo": "-9",
-      "contrato_planilha": NaN,
-      "departamento": NaN,
-      "empenhado": 0.0,
-      "a_liquidar": 0.0,
-      "liquidado_a_pagar": 0.0,
+      "processo": "292522022",
+      "contrato_planilha": "COMPARTILHADA",
+      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
+      "empenhado": 13561000.0,
+      "a_liquidar": 6780500.0,
+      "liquidado_a_pagar": 6780500.0,
       "pago_acumulado": 0.0
     },
     {
@@ -160003,12 +160207,12 @@
       "acao": "20ZV",
       "ptres": "DP11258",
       "favorecido": "07963861000114",
-      "processo": "-9",
-      "contrato_planilha": NaN,
-      "departamento": NaN,
-      "empenhado": 0.0,
-      "a_liquidar": 0.0,
-      "liquidado_a_pagar": 0.0,
+      "processo": "291482022",
+      "contrato_planilha": "COMPARTILHADA",
+      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
+      "empenhado": 11517686.96,
+      "a_liquidar": 5758843.48,
+      "liquidado_a_pagar": 5758843.48,
       "pago_acumulado": 0.0
     },
     {
@@ -161329,12 +161533,12 @@
       "acao": "20ZV",
       "ptres": "DP11258",
       "favorecido": "18404780000109",
-      "processo": "-9",
-      "contrato_planilha": NaN,
-      "departamento": NaN,
-      "empenhado": 0.0,
-      "a_liquidar": 0.0,
-      "liquidado_a_pagar": 0.0,
+      "processo": "294152022",
+      "contrato_planilha": "COMPARTILHADA",
+      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
+      "empenhado": 9550000.0,
+      "a_liquidar": 4775000.0,
+      "liquidado_a_pagar": 4775000.0,
       "pago_acumulado": 0.0
     },
     {
@@ -161397,12 +161601,12 @@
       "acao": "20ZV",
       "ptres": "DP11258",
       "favorecido": "01612089000100",
-      "processo": "-9",
-      "contrato_planilha": NaN,
-      "departamento": NaN,
-      "empenhado": 0.0,
-      "a_liquidar": 0.0,
-      "liquidado_a_pagar": 0.0,
+      "processo": "290882022",
+      "contrato_planilha": "COMPARTILHADA",
+      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
+      "empenhado": 9550000.0,
+      "a_liquidar": 4775000.0,
+      "liquidado_a_pagar": 4775000.0,
       "pago_acumulado": 0.0
     },
     {
@@ -162570,12 +162774,12 @@
       "acao": "21B6",
       "ptres": "FORMATER",
       "favorecido": "158156",
-      "processo": "-9",
+      "processo": "23844.008741/2022-26",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (420013/DECAP · PO 0008)",
-      "empenhado": 3600.0,
-      "a_liquidar": 1800.0,
-      "liquidado_a_pagar": 1800.0,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -162587,12 +162791,12 @@
       "acao": "21B6",
       "ptres": "FORMATER",
       "favorecido": "158156",
-      "processo": "-9",
+      "processo": "23844.009217/2022-72",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (420013/DECAP · PO 0008)",
-      "empenhado": 3200.0,
-      "a_liquidar": 1600.0,
-      "liquidado_a_pagar": 1600.0,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
@@ -162607,10 +162811,10 @@
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
       "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO 0000)",
-      "empenhado": 69215.0,
+      "empenhado": 2450.0,
       "a_liquidar": 0.0,
       "liquidado_a_pagar": 0.0,
-      "pago_acumulado": 69215.0
+      "pago_acumulado": 2450.0
     },
     {
       "tipo_recurso": "RAP001 (RAP_20ZV)",
@@ -171164,7 +171368,7 @@
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_20ZV)",
       "ne_ccor": "420013000012013NE800231",
       "ne_curta": "2013NE800231",
       "mes_referencia": "DEZ/2026",
@@ -171174,7 +171378,7 @@
       "favorecido": "00360305000104",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
+      "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO 0000)",
       "empenhado": 1000000.0,
       "a_liquidar": 0.0,
       "liquidado_a_pagar": 1000000.0,
@@ -171385,7 +171589,7 @@
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_20ZV)",
       "ne_ccor": "420013000012014NE800100",
       "ne_curta": "2014NE800100",
       "mes_referencia": "DEZ/2026",
@@ -171395,7 +171599,7 @@
       "favorecido": "00360305000104",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO 0000)",
+      "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO 0000)",
       "empenhado": 250000.0,
       "a_liquidar": 0.0,
       "liquidado_a_pagar": 250000.0,
@@ -172694,7 +172898,7 @@
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_20ZV)",
       "ne_ccor": "420013000012016NE800109",
       "ne_curta": "2016NE800109",
       "mes_referencia": "DEZ/2026",
@@ -172704,7 +172908,7 @@
       "favorecido": "00360305000104",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO MP02)",
+      "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO MP02)",
       "empenhado": 731093.75,
       "a_liquidar": 0.0,
       "liquidado_a_pagar": 731093.75,
@@ -176077,7 +176281,7 @@
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_20ZV)",
       "ne_ccor": "420013000012016NE800442",
       "ne_curta": "2016NE800442",
       "mes_referencia": "DEZ/2026",
@@ -176087,14 +176291,14 @@
       "favorecido": "00360305000104",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO EIND)",
+      "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO EIND)",
       "empenhado": 55000.0,
       "a_liquidar": 0.0,
       "liquidado_a_pagar": 55000.0,
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_20ZV)",
       "ne_ccor": "420013000012016NE800443",
       "ne_curta": "2016NE800443",
       "mes_referencia": "DEZ/2026",
@@ -176104,14 +176308,14 @@
       "favorecido": "00360305000104",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO EIND)",
+      "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO EIND)",
       "empenhado": 9750.0,
       "a_liquidar": 4875.0,
       "liquidado_a_pagar": 4875.0,
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_20ZV)",
       "ne_ccor": "420013000012016NE800444",
       "ne_curta": "2016NE800444",
       "mes_referencia": "DEZ/2026",
@@ -176121,7 +176325,7 @@
       "favorecido": "00360305000104",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO EIND)",
+      "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO EIND)",
       "empenhado": 52750.0,
       "a_liquidar": 0.0,
       "liquidado_a_pagar": 52750.0,
@@ -176162,7 +176366,7 @@
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_20ZV)",
       "ne_ccor": "420013000012016NE800447",
       "ne_curta": "2016NE800447",
       "mes_referencia": "DEZ/2026",
@@ -176172,7 +176376,7 @@
       "favorecido": "00360305000104",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO EIND)",
+      "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO EIND)",
       "empenhado": 78750.0,
       "a_liquidar": 39375.0,
       "liquidado_a_pagar": 39375.0,
@@ -178185,7 +178389,7 @@
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_20ZV)",
       "ne_ccor": "420013000012016NE800619",
       "ne_curta": "2016NE800619",
       "mes_referencia": "DEZ/2026",
@@ -178195,14 +178399,14 @@
       "favorecido": "00360305000104",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO EIND)",
+      "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO EIND)",
       "empenhado": 10000.0,
       "a_liquidar": 5000.0,
       "liquidado_a_pagar": 5000.0,
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_20ZV)",
       "ne_ccor": "420013000012016NE800620",
       "ne_curta": "2016NE800620",
       "mes_referencia": "DEZ/2026",
@@ -178212,14 +178416,14 @@
       "favorecido": "00360305000104",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO EIND)",
+      "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO EIND)",
       "empenhado": 7500.0,
       "a_liquidar": 3750.0,
       "liquidado_a_pagar": 3750.0,
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_20ZV)",
       "ne_ccor": "420013000012016NE800621",
       "ne_curta": "2016NE800621",
       "mes_referencia": "DEZ/2026",
@@ -178229,7 +178433,7 @@
       "favorecido": "00360305000104",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO EIND)",
+      "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO EIND)",
       "empenhado": 88790.0,
       "a_liquidar": 44395.0,
       "liquidado_a_pagar": 44395.0,
@@ -178304,7 +178508,7 @@
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_20ZV)",
       "ne_ccor": "420013000012016NE800626",
       "ne_curta": "2016NE800626",
       "mes_referencia": "DEZ/2026",
@@ -178314,14 +178518,14 @@
       "favorecido": "00360305000104",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO EIND)",
+      "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO EIND)",
       "empenhado": 65310.0,
       "a_liquidar": 32655.0,
       "liquidado_a_pagar": 32655.0,
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_20ZV)",
       "ne_ccor": "420013000012016NE800627",
       "ne_curta": "2016NE800627",
       "mes_referencia": "DEZ/2026",
@@ -178331,14 +178535,14 @@
       "favorecido": "00360305000104",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO EIND)",
+      "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO EIND)",
       "empenhado": 22076.0,
       "a_liquidar": 11038.0,
       "liquidado_a_pagar": 11038.0,
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_20ZV)",
       "ne_ccor": "420013000012016NE800628",
       "ne_curta": "2016NE800628",
       "mes_referencia": "DEZ/2026",
@@ -178348,7 +178552,7 @@
       "favorecido": "00360305000104",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO EIND)",
+      "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO EIND)",
       "empenhado": 10000.0,
       "a_liquidar": 5000.0,
       "liquidado_a_pagar": 5000.0,
@@ -180463,7 +180667,7 @@
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_20ZV)",
       "ne_ccor": "420013000012016NE800846",
       "ne_curta": "2016NE800846",
       "mes_referencia": "DEZ/2026",
@@ -180473,14 +180677,14 @@
       "favorecido": "00360305000104",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO EIND)",
+      "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO EIND)",
       "empenhado": 11874.0,
       "a_liquidar": 5937.0,
       "liquidado_a_pagar": 5937.0,
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_20ZV)",
       "ne_ccor": "420013000012016NE800847",
       "ne_curta": "2016NE800847",
       "mes_referencia": "DEZ/2026",
@@ -180490,7 +180694,7 @@
       "favorecido": "00360305000104",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO EIND)",
+      "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO EIND)",
       "empenhado": 22376.0,
       "a_liquidar": 11188.0,
       "liquidado_a_pagar": 11188.0,
@@ -180769,7 +180973,7 @@
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_20ZV)",
       "ne_ccor": "420013000012016NE800868",
       "ne_curta": "2016NE800868",
       "mes_referencia": "DEZ/2026",
@@ -180779,7 +180983,7 @@
       "favorecido": "00360305000104",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO EIND)",
+      "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO EIND)",
       "empenhado": 5804.0,
       "a_liquidar": 2902.0,
       "liquidado_a_pagar": 2902.0,
@@ -181976,7 +182180,7 @@
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_20ZV)",
       "ne_ccor": "420013000012016NE800989",
       "ne_curta": "2016NE800989",
       "mes_referencia": "DEZ/2026",
@@ -181986,7 +182190,7 @@
       "favorecido": "00360305000104",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO EIND)",
+      "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO EIND)",
       "empenhado": 5000.0,
       "a_liquidar": 2500.0,
       "liquidado_a_pagar": 2500.0,
@@ -185597,7 +185801,7 @@
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_20ZV)",
       "ne_ccor": "420013000012017NE800830",
       "ne_curta": "2017NE800830",
       "mes_referencia": "DEZ/2026",
@@ -185607,7 +185811,7 @@
       "favorecido": "00360305000104",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO EIND)",
+      "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO EIND)",
       "empenhado": 25000.0,
       "a_liquidar": 12500.0,
       "liquidado_a_pagar": 12500.0,
@@ -185631,7 +185835,7 @@
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_20ZV)",
       "ne_ccor": "420013000012017NE800832",
       "ne_curta": "2017NE800832",
       "mes_referencia": "DEZ/2026",
@@ -185641,7 +185845,7 @@
       "favorecido": "00360305000104",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO EIND)",
+      "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO EIND)",
       "empenhado": 9000.0,
       "a_liquidar": 4500.0,
       "liquidado_a_pagar": 4500.0,
@@ -187739,7 +187943,7 @@
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_20ZV)",
       "ne_ccor": "420013000012017NE801048",
       "ne_curta": "2017NE801048",
       "mes_referencia": "DEZ/2026",
@@ -187749,7 +187953,7 @@
       "favorecido": "00360305000104",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO EIND)",
+      "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO EIND)",
       "empenhado": 43500.0,
       "a_liquidar": 21750.0,
       "liquidado_a_pagar": 21750.0,
@@ -187773,7 +187977,7 @@
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_20ZV)",
       "ne_ccor": "420013000012017NE801050",
       "ne_curta": "2017NE801050",
       "mes_referencia": "DEZ/2026",
@@ -187783,14 +187987,14 @@
       "favorecido": "00360305000104",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO EIND)",
+      "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO EIND)",
       "empenhado": 31500.0,
       "a_liquidar": 15750.0,
       "liquidado_a_pagar": 15750.0,
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_20ZV)",
       "ne_ccor": "420013000012017NE801051",
       "ne_curta": "2017NE801051",
       "mes_referencia": "DEZ/2026",
@@ -187800,14 +188004,14 @@
       "favorecido": "00360305000104",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO EIND)",
+      "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO EIND)",
       "empenhado": 15892.0,
       "a_liquidar": 7946.0,
       "liquidado_a_pagar": 7946.0,
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_20ZV)",
       "ne_ccor": "420013000012017NE801052",
       "ne_curta": "2017NE801052",
       "mes_referencia": "DEZ/2026",
@@ -187817,14 +188021,14 @@
       "favorecido": "00360305000104",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO EIND)",
+      "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO EIND)",
       "empenhado": 40000.0,
       "a_liquidar": 20000.0,
       "liquidado_a_pagar": 20000.0,
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_20ZV)",
       "ne_ccor": "420013000012017NE801053",
       "ne_curta": "2017NE801053",
       "mes_referencia": "DEZ/2026",
@@ -187834,14 +188038,14 @@
       "favorecido": "00360305000104",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO EIND)",
+      "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO EIND)",
       "empenhado": 25000.0,
       "a_liquidar": 12500.0,
       "liquidado_a_pagar": 12500.0,
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_20ZV)",
       "ne_ccor": "420013000012017NE801054",
       "ne_curta": "2017NE801054",
       "mes_referencia": "DEZ/2026",
@@ -187851,14 +188055,14 @@
       "favorecido": "00360305000104",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO EIND)",
+      "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO EIND)",
       "empenhado": 25000.0,
       "a_liquidar": 12500.0,
       "liquidado_a_pagar": 12500.0,
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_20ZV)",
       "ne_ccor": "420013000012017NE801055",
       "ne_curta": "2017NE801055",
       "mes_referencia": "DEZ/2026",
@@ -187868,7 +188072,7 @@
       "favorecido": "00360305000104",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO EIND)",
+      "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO EIND)",
       "empenhado": 17500.0,
       "a_liquidar": 8750.0,
       "liquidado_a_pagar": 8750.0,
@@ -187892,7 +188096,7 @@
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_20ZV)",
       "ne_ccor": "420013000012017NE801062",
       "ne_curta": "2017NE801062",
       "mes_referencia": "DEZ/2026",
@@ -187902,7 +188106,7 @@
       "favorecido": "00360305000104",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO EIND)",
+      "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO EIND)",
       "empenhado": 20000.0,
       "a_liquidar": 10000.0,
       "liquidado_a_pagar": 10000.0,
@@ -187994,7 +188198,7 @@
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_20ZV)",
       "ne_ccor": "420013000012017NE801068",
       "ne_curta": "2017NE801068",
       "mes_referencia": "DEZ/2026",
@@ -188004,7 +188208,7 @@
       "favorecido": "00360305000104",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (20ZV/FISCON · PO EIND)",
+      "departamento": "VERIFICAR (20ZV/FISCON/130141,130255 e 135098 · PO EIND)",
       "empenhado": 62000.0,
       "a_liquidar": 31000.0,
       "liquidado_a_pagar": 31000.0,
@@ -188385,7 +188589,7 @@
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_8622)",
       "ne_ccor": "420013000012023NE000809",
       "ne_curta": "2023NE000809",
       "mes_referencia": "DEZ/2026",
@@ -188395,7 +188599,7 @@
       "favorecido": "10501105000188",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "DECAP",
+      "departamento": "VERIFICAR (420013/DECAP · PO 0000)",
       "empenhado": 383.0,
       "a_liquidar": 191.5,
       "liquidado_a_pagar": 191.5,
@@ -188504,7 +188708,7 @@
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_8622)",
       "ne_ccor": "420013000012024NE000067",
       "ne_curta": "2024NE000067",
       "mes_referencia": "DEZ/2026",
@@ -188514,7 +188718,7 @@
       "favorecido": "18104789000196",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "DECAP",
+      "departamento": "VERIFICAR (420013/DECAP · PO 0000)",
       "empenhado": 382000.0,
       "a_liquidar": 0.0,
       "liquidado_a_pagar": 0.0,
@@ -188640,7 +188844,7 @@
       "pago_acumulado": 257258.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_8622)",
       "ne_ccor": "420013000012024NE000101",
       "ne_curta": "2024NE000101",
       "mes_referencia": "DEZ/2026",
@@ -188650,7 +188854,7 @@
       "favorecido": "17096327000101",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "DECAP",
+      "departamento": "VERIFICAR (420013/DECAP · PO 0000)",
       "empenhado": 249484.0,
       "a_liquidar": 124742.0,
       "liquidado_a_pagar": 124742.0,
@@ -188674,7 +188878,7 @@
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_8622)",
       "ne_ccor": "420013000012025NE000056",
       "ne_curta": "2025NE000056",
       "mes_referencia": "DEZ/2026",
@@ -188684,7 +188888,7 @@
       "favorecido": "07508072000193",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "DECAP",
+      "departamento": "VERIFICAR (420013/DECAP · PO 0000)",
       "empenhado": 152800.0,
       "a_liquidar": 0.0,
       "liquidado_a_pagar": 0.0,
@@ -188759,7 +188963,7 @@
       "pago_acumulado": 189774.88
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_8622)",
       "ne_ccor": "420013000012025NE000061",
       "ne_curta": "2025NE000061",
       "mes_referencia": "DEZ/2026",
@@ -188769,14 +188973,14 @@
       "favorecido": "13282432000184",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "DECAP",
+      "departamento": "VERIFICAR (420013/DECAP · PO 0000)",
       "empenhado": 191000.0,
       "a_liquidar": 0.0,
       "liquidado_a_pagar": 0.0,
       "pago_acumulado": 191000.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_8622)",
       "ne_ccor": "420013000012025NE000062",
       "ne_curta": "2025NE000062",
       "mes_referencia": "DEZ/2026",
@@ -188786,14 +188990,14 @@
       "favorecido": "36006828000102",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "DECAP",
+      "departamento": "VERIFICAR (420013/DECAP · PO 0000)",
       "empenhado": 286500.0,
       "a_liquidar": 0.0,
       "liquidado_a_pagar": 0.0,
       "pago_acumulado": 286500.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_8622)",
       "ne_ccor": "420013000012025NE000063",
       "ne_curta": "2025NE000063",
       "mes_referencia": "DEZ/2026",
@@ -188803,7 +189007,7 @@
       "favorecido": "06983663000150",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "DECAP",
+      "departamento": "VERIFICAR (420013/DECAP · PO 0000)",
       "empenhado": 315178.62,
       "a_liquidar": 28679.31,
       "liquidado_a_pagar": 28679.31,
@@ -188861,7 +189065,7 @@
       "pago_acumulado": 238750.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_8622)",
       "ne_ccor": "420013000012025NE000070",
       "ne_curta": "2025NE000070",
       "mes_referencia": "DEZ/2026",
@@ -188871,7 +189075,7 @@
       "favorecido": "18104789000196",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "DECAP",
+      "departamento": "VERIFICAR (420013/DECAP · PO 0000)",
       "empenhado": 477500.0,
       "a_liquidar": 238750.0,
       "liquidado_a_pagar": 238750.0,
@@ -188895,7 +189099,7 @@
       "pago_acumulado": 185751.91
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_8622)",
       "ne_ccor": "420013000012025NE000072",
       "ne_curta": "2025NE000072",
       "mes_referencia": "DEZ/2026",
@@ -188905,14 +189109,14 @@
       "favorecido": "22251713000160",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "DECAP",
+      "departamento": "VERIFICAR (420013/DECAP · PO 0000)",
       "empenhado": 191000.0,
       "a_liquidar": 0.0,
       "liquidado_a_pagar": 0.0,
       "pago_acumulado": 191000.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_8622)",
       "ne_ccor": "420013000012025NE000073",
       "ne_curta": "2025NE000073",
       "mes_referencia": "DEZ/2026",
@@ -188922,14 +189126,14 @@
       "favorecido": "20409373000128",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "DECAP",
+      "departamento": "VERIFICAR (420013/DECAP · PO 0000)",
       "empenhado": 384709.36,
       "a_liquidar": 2709.36,
       "liquidado_a_pagar": 2709.36,
       "pago_acumulado": 379290.64
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_8622)",
       "ne_ccor": "420013000012025NE000075",
       "ne_curta": "2025NE000075",
       "mes_referencia": "DEZ/2026",
@@ -188939,7 +189143,7 @@
       "favorecido": "09372995000196",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "DECAP",
+      "departamento": "VERIFICAR (420013/DECAP · PO 0000)",
       "empenhado": 477500.0,
       "a_liquidar": 238750.0,
       "liquidado_a_pagar": 238750.0,
@@ -188963,7 +189167,7 @@
       "pago_acumulado": 191000.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_8622)",
       "ne_ccor": "420013000012025NE000079",
       "ne_curta": "2025NE000079",
       "mes_referencia": "DEZ/2026",
@@ -188973,7 +189177,7 @@
       "favorecido": "18104789000196",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "DECAP",
+      "departamento": "VERIFICAR (420013/DECAP · PO 0000)",
       "empenhado": 382000.0,
       "a_liquidar": 191000.0,
       "liquidado_a_pagar": 191000.0,
@@ -188997,7 +189201,7 @@
       "pago_acumulado": 285858.4
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_8622)",
       "ne_ccor": "420013000012025NE000081",
       "ne_curta": "2025NE000081",
       "mes_referencia": "DEZ/2026",
@@ -189007,14 +189211,14 @@
       "favorecido": "05453827000174",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "DECAP",
+      "departamento": "VERIFICAR (420013/DECAP · PO 0000)",
       "empenhado": 191000.0,
       "a_liquidar": 0.0,
       "liquidado_a_pagar": 0.0,
       "pago_acumulado": 191000.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_8622)",
       "ne_ccor": "420013000012025NE000082",
       "ne_curta": "2025NE000082",
       "mes_referencia": "DEZ/2026",
@@ -189024,14 +189228,14 @@
       "favorecido": "04656234000142",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "DECAP",
+      "departamento": "VERIFICAR (420013/DECAP · PO 0000)",
       "empenhado": 41000.0,
       "a_liquidar": 0.0,
       "liquidado_a_pagar": 0.0,
       "pago_acumulado": 41000.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_8622)",
       "ne_ccor": "420013000012025NE000083",
       "ne_curta": "2025NE000083",
       "mes_referencia": "DEZ/2026",
@@ -189041,14 +189245,14 @@
       "favorecido": "04656234000142",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "DECAP",
+      "departamento": "VERIFICAR (420013/DECAP · PO 0000)",
       "empenhado": 151310.0,
       "a_liquidar": 1310.0,
       "liquidado_a_pagar": 1310.0,
       "pago_acumulado": 148690.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_8622)",
+      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
       "ne_ccor": "420013000012025NE000090",
       "ne_curta": "2025NE000090",
       "mes_referencia": "DEZ/2026",
@@ -189058,14 +189262,14 @@
       "favorecido": "00325635000169",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (420013/DECAP · PO 0000)",
+      "departamento": "DECAP",
       "empenhado": 257500.0,
       "a_liquidar": 0.0,
       "liquidado_a_pagar": 0.0,
       "pago_acumulado": 257500.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_8622)",
       "ne_ccor": "420013000012025NE000091",
       "ne_curta": "2025NE000091",
       "mes_referencia": "DEZ/2026",
@@ -189075,7 +189279,7 @@
       "favorecido": "00325635000169",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "DECAP",
+      "departamento": "VERIFICAR (420013/DECAP · PO 0000)",
       "empenhado": 220000.0,
       "a_liquidar": 0.0,
       "liquidado_a_pagar": 0.0,
@@ -189099,7 +189303,7 @@
       "pago_acumulado": 107230.8
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_8622)",
       "ne_ccor": "420013000012025NE000094",
       "ne_curta": "2025NE000094",
       "mes_referencia": "DEZ/2026",
@@ -189109,14 +189313,14 @@
       "favorecido": "20181590000103",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "DECAP",
+      "departamento": "VERIFICAR (420013/DECAP · PO 0000)",
       "empenhado": 192000.0,
       "a_liquidar": 1000.0,
       "liquidado_a_pagar": 1000.0,
       "pago_acumulado": 190000.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
+      "tipo_recurso": "RAP001 (RAP_8622)",
       "ne_ccor": "420013000012025NE000113",
       "ne_curta": "2025NE000113",
       "mes_referencia": "DEZ/2026",
@@ -189126,7 +189330,7 @@
       "favorecido": "67662437000161",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "DECAP",
+      "departamento": "VERIFICAR (420013/DECAP · PO 0000)",
       "empenhado": 215436.03,
       "a_liquidar": 24436.03,
       "liquidado_a_pagar": 24436.03,
@@ -189167,7 +189371,7 @@
       "pago_acumulado": 0.0
     },
     {
-      "tipo_recurso": "RAP001 (RAP_8622)",
+      "tipo_recurso": "RAP001 (RAP_OUTRAS)",
       "ne_ccor": "420013000012025NE000121",
       "ne_curta": "2025NE000121",
       "mes_referencia": "DEZ/2026",
@@ -189177,7 +189381,7 @@
       "favorecido": "09350566000118",
       "processo": "-9",
       "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (420013/DECAP · PO 0000)",
+      "departamento": "DECAP",
       "empenhado": 191000.0,
       "a_liquidar": 0.0,
       "liquidado_a_pagar": 0.0,
@@ -189277,12 +189481,12 @@
       "acao": "21B6",
       "ptres": "I39100009",
       "favorecido": "34926188000115",
-      "processo": "-9",
-      "contrato_planilha": "COMPARTILHADA",
-      "departamento": "VERIFICAR (420013/DECAP · PO 0000)",
-      "empenhado": 200000.0,
-      "a_liquidar": 100000.0,
-      "liquidado_a_pagar": 100000.0,
+      "processo": "21000046752202120",
+      "contrato_planilha": NaN,
+      "departamento": NaN,
+      "empenhado": 0.0,
+      "a_liquidar": 0.0,
+      "liquidado_a_pagar": 0.0,
       "pago_acumulado": 0.0
     },
     {
